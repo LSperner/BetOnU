@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BetOnU 30-Day Execution Roadmap</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <nav class="topbar" aria-label="Roadmap summary">
+        <a class="brand-mark" href="#top" aria-label="BetOnU roadmap home">
+          <span class="brand-dot"></span>
+          <span>BetOnU</span>
+        </a>
+        <div class="topbar-meta">
+          <span>Internal execution tool</span>
+          <span>30 days</span>
+        </div>
+      </nav>
+
+      <section class="hero-grid" id="top">
+        <div class="hero-copy">
+          <p class="eyebrow">Launch preparation roadmap</p>
+          <h1>Move BetOnU from foundation to first-user readiness.</h1>
+          <p class="hero-text">
+            A practical 30-day operating plan for clarifying the offer, preparing product materials,
+            building the launch surface, and learning from the first interested players.
+          </p>
+        </div>
+
+        <aside class="progress-panel" aria-labelledby="progress-title">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Overall progress</p>
+              <h2 id="progress-title"><span id="progressPercent">0%</span> complete</h2>
+            </div>
+            <span class="status-pill" id="statusPill">Ready</span>
+          </div>
+          <div class="progress-track" aria-hidden="true">
+            <span class="progress-fill" id="progressFill"></span>
+          </div>
+          <div class="progress-stats">
+            <span><strong id="completedCount">0</strong> done</span>
+            <span><strong id="openCount">0</strong> open</span>
+            <span><strong id="highOpenCount">0</strong> high priority</span>
+          </div>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <section class="command-center" aria-label="Roadmap command center">
+        <article class="focus-card today-card">
+          <div class="section-label">Today’s Focus</div>
+          <h2 id="todayTitle">Day 1</h2>
+          <p id="todaySummary">Loading roadmap focus...</p>
+          <div class="focus-list" id="todayFocusList"></div>
+        </article>
+
+        <article class="focus-card next-card">
+          <div class="section-label">Next Action</div>
+          <h2 id="nextActionTitle">Find the next task</h2>
+          <p id="nextActionText">Complete the next open high-priority task to keep momentum clean.</p>
+          <button class="primary-button" id="jumpNextAction" type="button">Jump to task</button>
+        </article>
+
+        <article class="focus-card week-card">
+          <div class="section-label">This Week’s Goal</div>
+          <h2 id="weekGoalTitle">Week 1</h2>
+          <p id="weekGoalText">Clarify the foundation before building launch materials.</p>
+          <div class="mini-progress">
+            <span id="weekProgressLabel">0%</span>
+            <div class="mini-track" aria-hidden="true">
+              <span id="weekProgressFill"></span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="toolbar" aria-label="Roadmap controls">
+        <div>
+          <p class="section-label">Task View</p>
+          <div class="filters" role="group" aria-label="Filter tasks">
+            <button class="filter-button active" type="button" data-filter="all">All tasks</button>
+            <button class="filter-button" type="button" data-filter="open">Open tasks</button>
+            <button class="filter-button" type="button" data-filter="completed">Completed tasks</button>
+            <button class="filter-button" type="button" data-filter="high">High priority</button>
+          </div>
+        </div>
+        <button class="ghost-button" id="resetProgress" type="button">Reset progress</button>
+      </section>
+
+      <section class="instructions" aria-labelledby="instructions-title">
+        <div>
+          <p class="section-label">How to use</p>
+          <h2 id="instructions-title">Work one day at a time, but keep the launch system in view.</h2>
+        </div>
+        <p>
+          Check off tasks as they are completed. The page saves progress in this browser, highlights
+          the next open action, and keeps each week focused on a clear output.
+        </p>
+      </section>
+
+      <section class="weeks" id="weeksContainer" aria-label="30-day roadmap"></section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
