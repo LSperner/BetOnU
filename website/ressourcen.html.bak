@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recruiting-Ressourcen | BetOnU DIY Recruiting</title>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <div class="header-wrapper" id="headerWrapper">
+    <header class="site-header" id="siteHeader">
+      <a class="brand-mark" href="index.html" aria-label="BetOnU Startseite">
+        <span class="brand-dot"></span>
+        <span>BetOnU</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="produkt.html">Produkt &amp; Preise</a>
+        <a class="nav-link" href="wie-es-funktioniert.html">Methode</a>
+        <a class="nav-link" href="fuer-eltern.html">Für Eltern</a>
+        <a class="nav-link" href="erfahrungen.html">Erfahrungen</a>
+        <a class="nav-link" href="ressourcen.html">Ressourcen</a>
+        <a class="nav-link" href="about.html">Über uns</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <button class="btn btn-primary btn-cta-open" id="navCtaBtn" type="button">Beta freischalten</button>
+        <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menü öffnen" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="top" style="padding-top: 160px; padding-bottom: 80px; text-align: center;">
+    <div class="container">
+      <span class="eyebrow">Recruiting Hub</span>
+      <h1 class="section-title" style="margin: 0 auto 24px auto;">Unsere kostenfreien Recruiting-Ressourcen</h1>
+      <p class="section-subtitle" style="margin: 0 auto 40px auto;">
+        Erfolgreiches Recruiting baut auf echtem Wissen auf. Nutze unsere Fachartikel, Leitfäden und interaktiven Vorlagen, um dein Abenteuer USA bestens vorbereitet zu starten.
+      </p>
+    </div>
+  </section>
+
+  <!-- RESOURCES SUBPAGES PORTAL -->
+  <section style="background-color: var(--surface-soft); padding: 80px 0;">
+    <div class="container">
+      <h2 style="font-size: 32px; text-align: center; margin-bottom: 48px;">1. Detaillierte Fachratgeber</h2>
+      <div class="features-grid" style="grid-template-columns: repeat(2, 1fr); gap: 32px; margin-bottom: 60px;">
+        
+        <!-- Link to College Soccer 101 -->
+        <a href="college-soccer-101.html" class="glass-panel" style="padding: 30px; display: block; text-decoration: none; transition: transform var(--transition-base);">
+          <h3 style="font-size: 20px; color: var(--green); margin-bottom: 12px; text-decoration: underline;">College Soccer 101 &rarr;</h3>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+            Lerne das US-amerikanische Ligasystem (NCAA D1, D2, D3, NAIA, JUCO) kennen. Verstehe, wie Budgets verteilt werden und wo du sportlich und akademisch am besten hineinpasst.
+          </p>
+        </a>
+
+        <!-- Link to Rekrutierungsprozess -->
+        <a href="rekrutierungsprozess.html" class="glass-panel" style="padding: 30px; display: block; text-decoration: none; transition: transform var(--transition-base);">
+          <h3 style="font-size: 20px; color: var(--green); margin-bottom: 12px; text-decoration: underline;">Outreach &amp; Trainer-Kontakt &rarr;</h3>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+            Die Kunst der E-Mail-Kommunikation. Hier findest du unsere goldenen Outreach-Regeln, Betreffzeilen-Strukturen und eine kopierfähige E-Mail-Vorlage an Trainer.
+          </p>
+        </a>
+
+        <!-- Link to Stipendien & Kosten -->
+        <a href="stipendien-und-kosten.html" class="glass-panel" style="padding: 30px; display: block; text-decoration: none; transition: transform var(--transition-base);">
+          <h3 style="font-size: 20px; color: var(--green); margin-bottom: 12px; text-decoration: underline;">Stipendien &amp; Budget-Rechner &rarr;</h3>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+            Finanzielle Klarheit. Lerne, wie Sportstipendien mit akademischem "Stacking" kombiniert werden, und nutze unseren interaktiven Rechner für deinen Eigenanteil.
+          </p>
+        </a>
+
+        <!-- Link to College-Leben -->
+        <a href="college-leben.html" class="glass-panel" style="padding: 30px; display: block; text-decoration: none; transition: transform var(--transition-base);">
+          <h3 style="font-size: 20px; color: var(--green); margin-bottom: 12px; text-decoration: underline;">Alltag eines Student-Athletes &rarr;</h3>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+            Ein ehrlicher Einblick in das Leben in den USA. Wie läuft ein typischer Tag zwischen Kraftraum, Vorlesung, Mannschaftstraining und Study Hall ab?
+          </p>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TEMPLATES & DOWNLOADS LIST -->
+  <section style="padding: 80px 0;">
+    <div class="container" style="max-width: 900px; text-align: left;">
+      <h2 style="font-size: 32px; text-align: center; margin-bottom: 40px;">2. Vorlagen &amp; Checklisten (Beta Downloads)</h2>
+      
+      <!-- Template 1 -->
+      <div class="advice-box" style="margin-bottom: 24px;">
+        <div class="advice-icon-wrapper" style="background-color: var(--green-soft); color: var(--green);"><span class="advice-icon">📊</span></div>
+        <div class="advice-content" style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 20px;">
+          <div>
+            <h4 class="advice-title" style="margin: 0 0 4px 0;">Notion Outreach-Tracker (V1.2)</h4>
+            <p class="advice-text" style="margin: 0; font-size: 13px; color: var(--muted);">Deine CRM-Datenbank für Trainer-Kontakte, E-Mail-Status und Verhandlungsangebote.</p>
+          </div>
+          <button class="btn btn-outline btn-cta-open" type="button" style="min-height: 40px; font-size: 13px; flex-shrink: 0;">Beta-Download</button>
+        </div>
+      </div>
+
+      <!-- Template 2 -->
+      <div class="advice-box" style="margin-bottom: 24px;">
+        <div class="advice-icon-wrapper" style="background-color: var(--blue-soft); color: var(--blue);"><span class="advice-icon">📹</span></div>
+        <div class="advice-content" style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 20px;">
+          <div>
+            <h4 class="advice-title" style="margin: 0 0 4px 0;">Video Editing Guide (PDF)</h4>
+            <p class="advice-text" style="margin: 0; font-size: 13px; color: var(--muted);">Die exakte Sekundenschablone, um ein Highlight-Video zu schneiden, das Trainer fesselt.</p>
+          </div>
+          <button class="btn btn-outline btn-cta-open" type="button" style="min-height: 40px; font-size: 13px; flex-shrink: 0;">Beta-Download</button>
+        </div>
+      </div>
+
+      <!-- Template 3 -->
+      <div class="advice-box" style="margin-bottom: 24px;">
+        <div class="advice-icon-wrapper" style="background-color: var(--amber-soft); color: var(--amber);"><span class="advice-icon">📧</span></div>
+        <div class="advice-content" style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 20px;">
+          <div>
+            <h4 class="advice-title" style="margin: 0 0 4px 0;">Die Recruiting E-Mail Vorlagen (PDF)</h4>
+            <p class="advice-text" style="margin: 0; font-size: 13px; color: var(--muted);">Sammlung aller Outreach- und Follow-up Vorlagen für D1, D2, NAIA und Junior Colleges.</p>
+          </div>
+          <button class="btn btn-outline btn-cta-open" type="button" style="min-height: 40px; font-size: 13px; flex-shrink: 0;">Beta-Download</button>
+        </div>
+      </div>
+
+      <!-- Template 4 -->
+      <div class="advice-box">
+        <div class="advice-icon-wrapper" style="background-color: var(--green-soft); color: var(--green);"><span class="advice-icon">🛂</span></div>
+        <div class="advice-content" style="display: flex; justify-content: space-between; align-items: center; width: 100%; gap: 20px;">
+          <div>
+            <h4 class="advice-title" style="margin: 0 0 4px 0;">US Visa Botschafts-Interview Leitfaden</h4>
+            <p class="advice-text" style="margin: 0; font-size: 13px; color: var(--muted);">Die 10 typischsten Fragen beim Konsulatstermin und wie du dich optimal verhältst.</p>
+          </div>
+          <button class="btn btn-outline btn-cta-open" type="button" style="min-height: 40px; font-size: 13px; flex-shrink: 0;">Beta-Download</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HIGHLIGHT VIDEO OPTIMIZER -->
+  <section style="background-color: var(--surface-soft); padding: 80px 0; border-top: 1px solid var(--line);">
+    <div class="container" style="max-width: 1000px;">
+      <div style="text-align: center; margin-bottom: 48px;">
+        <span class="eyebrow">Interaktives Tool</span>
+        <h2 style="font-size: 32px; margin: 0 auto 16px auto;">Highlight-Video-Optimizer</h2>
+        <p style="color: var(--muted); max-width: 600px; margin: 0 auto; font-size: 15px;">
+          US-Coaches sichten Hunderte Videos pro Woche. Teste jetzt kostenlos dein Bildmaterial gegen die professionellen Standards und steigere deine Klicks um ein Vielfaches!
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: start;">
+        <!-- Left Side: Checkboxes -->
+        <div class="glass-panel" style="padding: 30px;">
+          <h3 style="font-size: 20px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px;">Video-Checkliste</h3>
+          
+          <form id="videoOptimizerForm">
+            <!-- Category 1 -->
+            <div style="margin-bottom: 24px;">
+              <h4 style="font-size: 15px; color: var(--green); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                <span style="background: var(--green-soft); padding: 4px 8px; border-radius: 4px; font-size: 11px;">01</span>
+                Der Einstieg (Erste 30 Sekunden)
+              </h4>
+              <div style="display: flex; flex-direction: column; gap: 12px; padding-left: 12px;">
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="platziere-highlights" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);" checked>
+                  <span>Die absolut besten Szenen (Highlights, Tore, Aktionen) sind in den ersten 30 Sek. platziert.</span>
+                </label>
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="visualisierung" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);">
+                  <span>Jede Szene startet mit einer eindeutigen Markierung (Kreis/Pfeil/Highlight) auf deiner Position.</span>
+                </label>
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="kein-intro" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);">
+                  <span>Kein langes Text- oder Grafik-Intro (max. 3-5 Sekunden mit Name, Verein, Position und Abschlussjahr).</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Category 2 -->
+            <div style="margin-bottom: 24px;">
+              <h4 style="font-size: 15px; color: var(--blue); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                <span style="background: var(--blue-soft); padding: 4px 8px; border-radius: 4px; font-size: 11px;">02</span>
+                Video-Qualität &amp; Aufnahme
+              </h4>
+              <div style="display: flex; flex-direction: column; gap: 12px; padding-left: 12px;">
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="bildqualitaet" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);" checked>
+                  <span>Die Bildqualität ist hochauflösend (mindestens 720p, idealerweise 1080p). Keine pixeligen Clips.</span>
+                </label>
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="perspektive" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);">
+                  <span>Die Kamera ist erhöht (Seitenlinie, Tribüne) positioniert. Keine bodennahen Perspektiven.</span>
+                </label>
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="videolaenge" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);" checked>
+                  <span>Die Gesamtlänge des Highlight-Videos beträgt exakt 3 bis 5 Minuten.</span>
+                </label>
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="keine-drills" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);">
+                  <span>Das Video zeigt echte Spielszenen (11 gegen 11) und keine reinen Hütchen-Trainingsübungen.</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Category 3 -->
+            <div style="margin-bottom: 8px;">
+              <h4 style="font-size: 15px; color: var(--amber); margin-bottom: 12px; display: flex; align-items: center; gap: 8px;">
+                <span style="background: var(--amber-soft); padding: 4px 8px; border-radius: 4px; font-size: 11px;">03</span>
+                Auswahl &amp; Sound
+              </h4>
+              <div style="display: flex; flex-direction: column; gap: 12px; padding-left: 12px;">
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="positionsfokus" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);" checked>
+                  <span>Die Aktionen passen zu deiner Position (z.B. defensiver Spielaufbau &amp; Zweikampfstärke als IV).</span>
+                </label>
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="taktik-gesamt" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);">
+                  <span>Aktionen zeigen sowohl dein Spiel mit Ball als auch dein Umschalt- und Abwehrverhalten gegen den Ball.</span>
+                </label>
+                <label style="display: flex; gap: 12px; align-items: flex-start; font-size: 14px; cursor: pointer; color: var(--ink);">
+                  <input type="checkbox" class="video-check-input" data-tip="sound-musik" style="margin-top: 4px; transform: scale(1.1); accent-color: var(--green);" checked>
+                  <span>Keine übersteuerte, laute EDM-Musik oder urheberrechtlich geschützte Songs, die ablenken.</span>
+                </label>
+              </div>
+            </div>
+          </form>
+        </div>
+
+        <!-- Right Side: Results -->
+        <div class="glass-panel" style="padding: 30px; position: sticky; top: 100px; display: flex; flex-direction: column; align-items: center; text-align: center; border: 1px solid var(--line);">
+          <h3 style="font-size: 20px; border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 24px; width: 100%;">Dein Ergebnis</h3>
+          
+          <!-- Score Ring -->
+          <div style="position: relative; width: 130px; height: 130px; margin-bottom: 20px; display: flex; align-items: center; justify-content: center;">
+            <svg style="transform: rotate(-90deg); width: 100%; height: 100%;">
+              <circle cx="65" cy="65" r="55" stroke="var(--line)" stroke-width="10" fill="transparent" />
+              <circle id="videoScoreCircle" cx="65" cy="65" r="55" stroke="var(--green)" stroke-width="10" fill="transparent" 
+                      stroke-dasharray="345.57" stroke-dashoffset="345.57" style="transition: stroke-dashoffset 0.4s ease, stroke 0.4s ease;" />
+            </svg>
+            <div style="position: absolute; display: flex; flex-direction: column; align-items: center;">
+              <span id="videoScorePercent" style="font-family: 'Sora'; font-size: 32px; font-weight: 800; color: var(--ink); line-height: 1;">0%</span>
+              <span style="font-size: 10px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-top: 4px;">Bereit</span>
+            </div>
+          </div>
+
+          <!-- Status Badge -->
+          <div id="videoScoreBadge" style="padding: 6px 14px; border-radius: 99px; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 16px; transition: background 0.3s, color 0.3s; background-color: var(--line); color: var(--muted);">
+            Nicht bereit
+          </div>
+
+          <!-- Feedback Box -->
+          <p id="videoScoreFeedback" style="font-size: 13px; color: var(--muted); line-height: 1.6; margin-bottom: 24px; min-height: 80px;">
+            Wähle die Kriterien links aus, um den Reifegrad deines Recruiting-Videos live zu prüfen.
+          </p>
+
+          <!-- Dynamic Checklist Tips -->
+          <div style="width: 100%; text-align: left; background: var(--surface-soft); border-radius: var(--radius-md); padding: 16px; border: 1px solid var(--line);">
+            <h5 style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink); margin-bottom: 12px;">Wichtigste Optimierungen:</h5>
+            <ul id="videoScoreTips" style="margin: 0; padding-left: 18px; font-size: 12px; color: var(--muted); display: flex; flex-direction: column; gap: 8px; line-height: 1.5;">
+              <!-- Dynamically populated tips -->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" style="background: linear-gradient(135deg, var(--green-soft) 0%, var(--blue-soft) 100%); text-align: center; padding: 80px 0;">
+    <div class="container">
+      <h2 style="font-size: 32px; margin-bottom: 16px;">Sichere dir all diese Werkzeuge an einem Ort!</h2>
+      <p style="color: var(--muted); max-width: 600px; margin: 0 auto 32px auto; font-size: 16px;">
+        Mach Schluss mit blindem Raten. Trage dich in die Beta ein, lade dir die Tracker herunter und hol dir das strukturierte Wissen direkt auf deinen Rechner.
+      </p>
+      <button class="btn btn-green btn-cta-open" type="button">Beta freischalten</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="index.html">
+            <span class="brand-dot"></span>
+            <span>BetOnU</span>
+          </a>
+          <p class="footer-desc">
+            BetOnU ist das führende DIY-Recruiting-Bildungssystem für europäische Fußballer. Wir sind keine Agentur, sondern befähigen dich, deine US-College-Karriere eigenständig und erfolgreich zu starten.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produkt.html">Produkt &amp; Preise</a></li>
+            <li><a href="wie-es-funktioniert.html">Die BetOnU Methode</a></li>
+            <li><a href="fuer-eltern.html">Für Eltern</a></li>
+            <li><a href="erfahrungen.html">Erfahrungen &amp; Berichte</a></li>
+            <li><a href="about.html">Über uns</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Wissen &amp; Ressourcen</h4>
+          <ul class="footer-links">
+            <li><a href="college-soccer-101.html">College Soccer 101</a></li>
+            <li><a href="rekrutierungsprozess.html">Rekrutierungsprozess</a></li>
+            <li><a href="stipendien-und-kosten.html">Stipendien &amp; Kosten</a></li>
+            <li><a href="college-leben.html">College-Leben</a></li>
+            <li><a href="faq.html">Häufige Fragen (FAQ)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BetOnU. Alle Rechte vorbehalten.</p>
+        <p class="footer-desc" style="max-width: 480px; text-align: right; margin-top: 0; font-size: 11px;">
+          Disclaimer: BetOnU ist ein Bildungsdienstleister. Wir garantieren keine College-Zulassung, Visa-Erteilung oder Stipendien-Angebote. Der sportliche und akademische Erfolg hängt vom individuellen Einsatz ab.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- APPLICATION MODAL OVERLAY -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Modal schließen" type="button">&times;</button>
+      
+      <!-- Primary View: The Form -->
+      <div class="modal-form-body" id="modalFormBody">
+        <h3 id="modalTitle">Beta-Zugang sichern</h3>
+        <p class="modal-intro">
+          BetOnU startet in Kürze die exklusive Beta-Testphase für ambitionierte Spieler. Trage dich jetzt ein, um als einer der Ersten Zugriff zu erhalten.
+        </p>
+        <form class="beta-application-form" id="betaForm">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantName">Dein Name *</label>
+              <input id="applicantName" placeholder="Z.B. Lukas Schmidt" required type="text">
+            </div>
+            <div class="form-group">
+              <label for="applicantEmail">E-Mail-Adresse *</label>
+              <input id="applicantEmail" placeholder="Z.B. lukas@soccer.de" required type="email">
+            </div>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantAge">Geburtsjahr *</label>
+              <input id="applicantAge" max="2015" min="2004" placeholder="Z.B. 2008" required type="number">
+            </div>
+            <div class="form-group">
+              <label for="applicantPosition">Hauptposition *</label>
+              <select id="applicantPosition" required>
+                <option disabled selected value="">Wählen...</option>
+                <option value="goalkeeper">Torwart</option>
+                <option value="defender">Abwehrspieler</option>
+                <option value="midfielder">Mittelfeldspieler</option>
+                <option value="winger">Außenspieler</option>
+                <option value="striker">Stürmer</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantClub">Aktueller Verein &amp; Spielklasse *</label>
+            <input id="applicantClub" placeholder="Z.B. FC Köln U17, Westfalenliga" required type="text">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantVideo">Link zum Highlight-Video (optional)</label>
+            <input id="applicantVideo" placeholder="Z.B. YouTube, Vimeo, Veo Link" type="url">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantMotivation">Warum bist du ein perfekter DIY-Kandidat? (optional)</label>
+            <textarea id="applicantMotivation" placeholder="Erzähle uns kurz von deinen US-Zielen..."></textarea>
+          </div>
+          
+          <div class="form-privacy-note">
+            Mit Absenden dieses Formulars stimmst du zu, dass wir deine Daten zur Bearbeitung der Beta-Bewerbung speichern. Keine Weitergabe an Dritte.
+          </div>
+          
+          <button class="btn btn-green btn-cta-submit" type="submit">Bewerbung absenden</button>
+        </form>
+      </div>
+      
+      <!-- Secondary View: Success Screen -->
+      <div class="modal-success-panel" id="successPanel" style="display: none;">
+        <div class="success-icon-badge">✓</div>
+        <h3>Bewerbung erfolgreich eingegangen!</h3>
+        <p class="success-msg">
+          Vielen Dank, <strong id="successName">Spieler</strong>! Deine Bewerbungsdaten für die BetOnU Beta-Testphase wurden erfasst. Wir haben eine Bestätigungs-E-Mail an <strong id="successEmail">deine E-Mail</strong> gesendet.
+        </p>
+        <div class="success-next-steps">
+          <h4>Deine nächsten Schritte:</h4>
+          <ol>
+            <li><strong>Sichte dein Videomaterial:</strong> College-Trainer wollen Highlights sehen. Fange jetzt schon an, Spielszenen zu schneiden.</li>
+            <li><strong>Prüfe deine Schulnoten:</strong> Dein Notendurchschnitt (GPA) entscheidet über deine akademischen Stipendien.</li>
+            <li><strong>Bleib bereit:</strong> Wir melden uns in den nächsten Tagen mit deinem Auswertungs-Feedback bei dir!</li>
+          </ol>
+        </div>
+        <button class="btn btn-primary" id="successCloseBtn" type="button">Fenster schließen</button>
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

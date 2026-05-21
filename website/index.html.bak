@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BetOnU — US College Soccer Recruiting selbst in die Hand nehmen</title>
+  <meta name="description" content="Vergiss teure Vermittlungsagenturen. BetOnU gibt dir den Schritt-für-Schritt-Plan, Vorlagen und Experten-Feedback, um dein Sportstipendium in den USA selbst zu sichern.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <div class="header-wrapper" id="headerWrapper">
+    <header class="site-header" id="siteHeader">
+      <a class="brand-mark" href="index.html" aria-label="BetOnU Startseite">
+        <span class="brand-dot"></span>
+        <span>BetOnU</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="produkt.html">Produkt & Preise</a>
+        <a class="nav-link" href="wie-es-funktioniert.html">Methode</a>
+        <a class="nav-link" href="fuer-eltern.html">Für Eltern</a>
+        <a class="nav-link" href="erfahrungen.html">Erfahrungen</a>
+        <a class="nav-link" href="ressourcen.html">Ressourcen</a>
+        <a class="nav-link" href="about.html">Über uns</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <button class="btn btn-primary btn-cta-open" id="navCtaBtn" type="button">Beta freischalten</button>
+        <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menü öffnen" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <main id="top">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Bet on yourself.</span>
+          <h1>Nimm deine US-Karriere selbst in die Hand. Ohne teure Agentur.</h1>
+          <p class="hero-text">
+            Schluss mit leeren Versprechungen und 5.000 € Vermittlungsgebühr. 
+            BetOnU gibt dir den glasklaren Fahrplan, erprobte Vorlagen, echtes Experten-Feedback und volle Accountability, um College-Coaches direkt zu kontaktieren und dein Stipendium zu sichern.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-green btn-cta-open" id="heroCtaPrimary" type="button">Jetzt für Beta bewerben</button>
+            <a class="btn btn-outline" href="#problem">Mehr erfahren</a>
+          </div>
+          <div class="hero-badge-row">
+            <div class="hero-badge">
+              <span class="hero-badge-dot"></span>
+              <span>100% DIY & Eigenverantwortung</span>
+            </div>
+            <div class="hero-badge">
+              <span class="hero-badge-dot"></span>
+              <span>NCAA & NAIA konform</span>
+            </div>
+            <div class="hero-badge">
+              <span class="hero-badge-dot"></span>
+              <span>Keine versteckten Provisionen</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- Floating Interactive-Looking Sports Widget -->
+          <div class="dashboard-preview" aria-hidden="true">
+            <div class="db-header">
+              <span class="db-dot"></span>
+              <span class="db-dot"></span>
+              <span class="db-dot"></span>
+              <span class="db-title">BetOnU Athlete Board</span>
+            </div>
+            <div class="db-body">
+              <div class="db-top-widgets">
+                <div class="db-widget">
+                  <div class="db-widget-label">Aktuelle Phase</div>
+                  <div class="db-widget-val">Phase 3</div>
+                </div>
+                <div class="db-widget">
+                  <div class="db-widget-label">Outreach Kontakte</div>
+                  <div class="db-widget-val">42 Coaches</div>
+                </div>
+                <div class="db-widget">
+                  <div class="db-widget-label">Antworten</div>
+                  <div class="db-widget-val">8 positive</div>
+                </div>
+              </div>
+              <div class="db-main-layout">
+                <div class="db-list-panel">
+                  <div class="db-widget-label">Checkliste</div>
+                  <div class="db-row is-complete">
+                    <div class="db-row-left">
+                      <span class="db-row-circle"></span>
+                      <span class="db-row-txt">NCAA Account</span>
+                    </div>
+                  </div>
+                  <div class="db-row is-complete">
+                    <div class="db-row-left">
+                      <span class="db-row-circle"></span>
+                      <span class="db-row-txt">Highlight Video V2</span>
+                    </div>
+                  </div>
+                  <div class="db-row">
+                    <div class="db-row-left">
+                      <span class="db-row-circle"></span>
+                      <span class="db-row-txt">Outreach E-Mails</span>
+                    </div>
+                    <span class="db-row-pill">Aktiv</span>
+                  </div>
+                </div>
+                <div class="db-map-panel">
+                  <div class="db-widget-label">Target School Map</div>
+                  <div class="db-map-graphic">
+                    <span class="db-icon-pitch">⚽</span>
+                    <span class="db-map-tag">Midwest (D2/NAIA)</span>
+                  </div>
+                  <div class="db-footer-text">Verbindung aktiv • Live Tracking</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Decorative Floating Card -->
+          <div class="hero-badge-floating" aria-hidden="true">
+            <span class="icon">✓</span>
+            <div>
+              <p>Stipendium im Blick</p>
+              <p>Volle Budgetkontrolle</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM & COMPARISON SECTION -->
+    <section class="comparison-section reveal-on-scroll" id="problem">
+      <div class="container">
+        <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <span class="eyebrow">Der Vermittlungs-Markt</span>
+          <h2 class="section-title">Die €5.000-Lücke: Warum Agenturen überflüssig sind</h2>
+          <p class="section-subtitle">
+            Herkömmliche Agenturen verlangen astronomische Gebühren dafür, E-Mails in deinem Namen zu schreiben. US-Coaches wollen aber dich kennenlernen, nicht deine Agentur. Du kannst den gesamten Prozess professioneller, direkter und deutlich günstiger selbst steuern.
+          </p>
+        </div>
+
+        <div class="comparison-toggle-wrapper">
+          <div class="comparison-toggle" role="group" aria-label="Recruiting Vergleich">
+            <button class="comp-btn active" id="toggleDiy" type="button">BetOnU DIY-System</button>
+            <button class="comp-btn" id="toggleAgency" type="button">Traditionelle Agentur</button>
+          </div>
+        </div>
+
+        <div class="comparison-card" id="comparisonCard">
+          <div class="comparison-grid">
+            <!-- DIY PANEL (HIGHLIGHTED BY DEFAULT) -->
+            <div class="comp-panel diy" id="diyPanel">
+              <span class="premium-badge">Die moderne Alternative</span>
+              <h3>BetOnU — Das DIY-System</h3>
+              <div class="comp-price">Einmalig ab 199 €</div>
+              <ul class="comp-list">
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Echte Kontrolle über dein Schicksal</div>
+                    <div class="comp-item-desc">Du kontaktierst Coaches direkt. Keine Filter, keine Verzögerungen, direkte Beziehung zu den Entscheidern.</div>
+                  </div>
+                </li>
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Professionelles Video-Feedback</div>
+                    <div class="comp-item-desc">Dein Highlight-Video wird von echten Rekrutierungsspezialisten analysiert, um den optimalen ersten Eindruck zu sichern.</div>
+                  </div>
+                </li>
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Lebenslange Skills & Netzwerk</div>
+                    <div class="comp-item-desc">Du lernst, wie du dich bewirbst, Verträge verhandelst und dich selbst präsentierst. Fähigkeiten, die dir im Leben helfen.</div>
+                  </div>
+                </li>
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Nationale Bandbreite von High D1 bis JUCO</div>
+                    <div class="comp-item-desc">Wir helfen dir, realistische Ziele in der NCAA D1/D2, NAIA oder JUCO zu setzen, ohne dich auf unrealistische D1-Träume zu beschränken.</div>
+                  </div>
+                </li>
+              </ul>
+              <button class="btn btn-green btn-cta-open" style="width: 100%;" type="button">Prozess starten</button>
+            </div>
+
+            <!-- TRADITIONAL AGENCY PANEL -->
+            <div class="comp-panel agency" id="agencyPanel">
+              <h3>Vermittlungsagentur</h3>
+              <div class="comp-price">3.000 € — 5.000 €</div>
+              <ul class="comp-list">
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Enorme finanzielle Belastung</div>
+                    <div class="comp-item-desc">Hohe Vorauszahlungen, ohne zu wissen, ob du jemals ein passendes Angebot erhältst.</div>
+                  </div>
+                </li>
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Blackbox-Kommunikation</div>
+                    <div class="comp-item-desc">Coaches kontaktieren die Agentur, nicht dich. Du erfährst oft erst spät von Absagen oder verpasst Chancen durch langsame Vermittlung.</div>
+                  </div>
+                </li>
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Kein Lerneffekt</div>
+                    <div class="comp-item-desc">Die Arbeit wird für dich erledigt, aber du lernst nicht, wie du in den USA selbstständig kommunizierst und dich durchsetzt.</div>
+                  </div>
+                </li>
+                <li class="comp-item">
+                  <span class="comp-bullet" aria-hidden="true"></span>
+                  <div>
+                    <div class="comp-item-title">Oft leere D1-Versprechen</div>
+                    <div class="comp-item-desc">Agenturen werben oft mit exklusiven D1-Stipendien, obwohl D2, NAIA oder JUCO sportlich und akademisch oft die viel besseren Optionen sind.</div>
+                  </div>
+                </li>
+              </ul>
+              <div style="text-align: center; color: var(--muted); font-size: 13px; font-weight: 600; padding: 10px;">Enorme Kosten bei passiver Abhängigkeit</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DYNAMIC RECRUITING CHANCE CALCULATOR -->
+    <section class="reveal-on-scroll" id="chance-calculator" style="background-color: var(--surface-soft); padding: 80px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);">
+      <div class="container" style="max-width: 900px;">
+        <div style="text-align: center; display: flex; flex-direction: column; align-items: center; margin-bottom: 40px;">
+          <span class="eyebrow">Interaktives Tool</span>
+          <h2 class="section-title">Berechne deine US-Chancen in 30 Sekunden</h2>
+          <p class="section-subtitle">
+            Wähle dein aktuelles Spielniveau und deine schulischen Noten, um eine sofortige Einschätzung deiner Stipendienchancen und empfohlenen US-Divisionen zu erhalten.
+          </p>
+        </div>
+
+        <div class="glass-panel" style="padding: 40px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start;">
+          <!-- Left Side: Inputs -->
+          <div>
+            <h3 style="font-size: 20px; margin-bottom: 24px; color: var(--ink);">Deine Daten</h3>
+            
+            <div class="form-group" style="margin-bottom: 20px;">
+              <label for="calcLeague" style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; color: var(--ink);">Aktuelles Spielniveau (Herren oder U19)</label>
+              <select id="calcLeague" class="form-control" style="width: 100%; min-height: 48px; border-radius: var(--radius-md); padding: 8px 12px; border: 1px solid var(--line); background-color: #ffffff;" required>
+                <option value="bundesliga">NLZ / U19-Bundesliga / Regionalliga Herren</option>
+                <option value="oberliga" selected>A-Jugend Oberliga / Westfalenliga / Bayernliga / Herren Oberliga</option>
+                <option value="landesliga">A-Jugend Landesliga / Herren Verbandsliga / Landesliga</option>
+                <option value="bezirksliga">Bezirksliga / Kreisliga / Breitensport</option>
+              </select>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 24px;">
+              <label for="calcGrades" style="display: block; font-size: 13px; font-weight: 600; margin-bottom: 8px; color: var(--ink);">Notendurchschnitt (Klasse 9-12/13)</label>
+              <select id="calcGrades" class="form-control" style="width: 100%; min-height: 48px; border-radius: var(--radius-md); padding: 8px 12px; border: 1px solid var(--line); background-color: #ffffff;" required>
+                <option value="excellent">Sehr gut (1,0 - 1,5)</option>
+                <option value="good" selected>Gut (1,6 - 2,2)</option>
+                <option value="average">Befriedigend (2,3 - 3,0)</option>
+                <option value="poor">Ausreichend (über 3,0)</option>
+              </select>
+            </div>
+
+            <button class="btn btn-green" id="btnCalculateChance" type="button" style="width: 100%; min-height: 48px;">Chancen berechnen</button>
+          </div>
+
+          <!-- Right Side: Outputs -->
+          <div id="calcResults" style="background: rgba(255, 255, 255, 0.4); border: 1px solid var(--line); border-radius: var(--radius-md); padding: 24px; min-height: 280px; display: flex; flex-direction: column; justify-content: center;">
+            <div id="calcPlaceholder" style="text-align: center; color: var(--muted);">
+              <div style="font-size: 40px; margin-bottom: 12px;">📊</div>
+              <p style="font-size: 14px; margin: 0;">Trage links deine sportlichen und schulischen Daten ein und klicke auf "Chancen berechnen", um deine Prognose zu sehen.</p>
+            </div>
+            
+            <div id="calcActiveResults" style="display: none;">
+              <h4 style="font-size: 18px; margin-top: 0; margin-bottom: 16px; color: var(--ink); border-bottom: 1px solid var(--line); padding-bottom: 8px;">Deine US-Recruiting-Prognose</h4>
+              
+              <div style="margin-bottom: 16px;">
+                <span style="font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 4px;">Geschätzter US-GPA:</span>
+                <strong id="calcGpaVal" style="font-size: 18px; color: var(--green);">3.5 (Sehr gut)</strong>
+              </div>
+
+              <div style="margin-bottom: 16px;">
+                <span style="font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 4px;">Empfohlene Divisionen:</span>
+                <span id="calcDivisionsVal" style="font-size: 14px; font-weight: 600; color: var(--ink);">NCAA D2, NAIA, NJCAA</span>
+              </div>
+
+              <div style="margin-bottom: 16px;">
+                <span style="font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 4px;">Sportstipendien-Wahrscheinlichkeit:</span>
+                <span id="calcChancesVal" style="font-size: 14px; font-weight: 600; color: var(--ink);">Hoch (Teilstipendien wahrscheinlich)</span>
+              </div>
+
+              <div style="margin-bottom: 8px;">
+                <span style="font-size: 11px; color: var(--muted); text-transform: uppercase; font-weight: 700; display: block; margin-bottom: 4px;">Realisierbares Jahresbudget (Eigenanteil):</span>
+                <strong id="calcBudgetVal" style="font-size: 18px; color: var(--ink);">$7.000 - $12.000 / Jahr</strong>
+              </div>
+              
+              <div style="font-size: 11px; color: var(--muted); line-height: 1.4; margin-top: 16px; padding-top: 8px; border-top: 1px dashed var(--line);">
+                * Unverbindliche Schätzung basierend auf historischen Recruiting-Daten. Sportstipendien hängen zusätzlich stark von deinem Highlight-Video und proaktivem Outreach ab.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- THE 5 PHASES SYSTEM -->
+    <section class="reveal-on-scroll" id="phases">
+      <div class="container">
+        <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <span class="eyebrow">Der Ablauf</span>
+          <h2 class="section-title">Deine Recruiting-Pipeline in 5 Phasen</h2>
+          <p class="section-subtitle">
+            Recruiting ist keine Magie. Es ist ein klarer, strukturierter Prozess. BetOnU führt dich Schritt für Schritt durch jede einzelne Phase, damit du keine wichtigen Fristen oder Formalitäten verpasst.
+          </p>
+        </div>
+
+        <div class="phases-timeline">
+          <!-- Phase 1 -->
+          <div class="phase-node">
+            <div class="phase-circle" aria-hidden="true">
+              <span class="nr">01</span>
+              <span class="lbl">Phase</span>
+            </div>
+            <div class="phase-content">
+              <div class="phase-info">
+                <h3>Das Fundament</h3>
+                <p class="phase-desc">
+                  Wir analysieren deine sportlichen und akademischen Voraussetzungen. Du erstellst dein standardisiertes Spielerprofil und lernst, wie du realistische Zielschulen in der NCAA (D1/D2), NAIA oder JUCO identifizierst.
+                </p>
+                <div class="phase-goals-title">Schlüsselziele</div>
+                <div class="phase-goals">
+                  <span class="phase-goal-tag">Spielerprofil erstellt</span>
+                  <span class="phase-goal-tag">EPA-Rechner durchgeführt</span>
+                  <span class="phase-goal-tag">Division-Targeting definiert</span>
+                </div>
+              </div>
+              <div class="phase-tasks">
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Akademische Dokumente übersetzen</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>NCAA/NAIA Eligibility Anforderungen klären</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Zielschulen-Liste aufbauen</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 2 -->
+          <div class="phase-node">
+            <div class="phase-circle" aria-hidden="true">
+              <span class="nr">02</span>
+              <span class="lbl">Phase</span>
+            </div>
+            <div class="phase-content">
+              <div class="phase-info">
+                <h3>Das Highlight-Video</h3>
+                <p class="phase-desc">
+                  Dein Video ist deine wichtigste Visitenkarte. Ein US-Coach verbringt meistens weniger als 60 Sekunden mit deiner ersten Sichtung. Wir zeigen dir, wie du dein Material optimal strukturierst und schneidest, und geben dir direktes, ehrliches Feedback.
+                </p>
+                <div class="phase-goals-title">Schlüsselziele</div>
+                <div class="phase-goals">
+                  <span class="phase-goal-tag">Rohmaterial strukturiert</span>
+                  <span class="phase-goal-tag">Experten-Feedback umgesetzt</span>
+                  <span class="phase-goal-tag">Video final hochgeladen</span>
+                </div>
+              </div>
+              <div class="phase-tasks">
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Szenenauswahl optimieren</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Grafische Marker hinzufügen</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Einstiegsszenen (erste 30 Sek) perfektionieren</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 3 -->
+          <div class="phase-node">
+            <div class="phase-circle" aria-hidden="true">
+              <span class="nr">03</span>
+              <span class="lbl">Phase</span>
+            </div>
+            <div class="phase-content">
+              <div class="phase-info">
+                <h3>Die Kontaktaufnahme</h3>
+                <p class="phase-desc">
+                  Jetzt gehst du in die Offensive. Du kontaktierst die Coaches deiner Zielschulen systematisch mit unseren erprobten, englischen E-Mail- und DM-Vorlagen. Dein Notion-Tracker sorgt dafür, dass du niemals den Überblick verlierst.
+                </p>
+                <div class="phase-goals-title">Schlüsselziele</div>
+                <div class="phase-goals">
+                  <span class="phase-goal-tag">Outreach gestartet</span>
+                  <span class="phase-goal-tag">Follow-ups terminiert</span>
+                  <span class="phase-goal-tag">Antworten im CRM getrackt</span>
+                </div>
+              </div>
+              <div class="phase-tasks">
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Individuelle Anschreiben aufsetzen</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Systematischer E-Mail-Outreach</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Social Media DMs (X/Twitter & Instagram) nutzen</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 4 -->
+          <div class="phase-node">
+            <div class="phase-circle" aria-hidden="true">
+              <span class="nr">04</span>
+              <span class="lbl">Phase</span>
+            </div>
+            <div class="phase-content">
+              <div class="phase-info">
+                <h3>Gespräche & Angebote</h3>
+                <p class="phase-desc">
+                  Sobald ein Coach Interesse zeigt, geht es in die Verhandlungen. Wir bereiten dich intensiv auf Zoom-Calls mit Coaches vor, erklären dir das Kleingedruckte in Stipendienangeboten und helfen dir, Kosten und sportlichen Fit abzuwägen.
+                </p>
+                <div class="phase-goals-title">Schlüsselziele</div>
+                <div class="phase-goals">
+                  <span class="phase-goal-tag">Zoom-Calls vorbereitet</span>
+                  <span class="phase-goal-tag">Finanzierungspläne berechnet</span>
+                  <span class="phase-goal-tag">Angebote verglichen</span>
+                </div>
+              </div>
+              <div class="phase-tasks">
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Vorbereitung auf Coach-Fragen</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Out-of-pocket Costs analysieren</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Verhandlungstaktiken anwenden</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 5 -->
+          <div class="phase-node">
+            <div class="phase-circle" aria-hidden="true">
+              <span class="nr">05</span>
+              <span class="lbl">Phase</span>
+            </div>
+            <div class="phase-content">
+              <div class="phase-info">
+                <h3>Zusage & Abreise</h3>
+                <p class="phase-desc">
+                  Das Angebot ist unterschrieben, jetzt folgt die Bürokratie. Wir begleiten dich durch den Dschungel der Spielberechtigung (NCAA/NAIA Eligibility Center), den Visumsantrag (I-20 Formular) und die Flugvorbereitung.
+                </p>
+                <div class="phase-goals-title">Schlüsselziele</div>
+                <div class="phase-goals">
+                  <span class="phase-goal-tag">National Letter of Intent unterschrieben</span>
+                  <span class="phase-goal-tag">US-Studentenvisum erteilt</span>
+                  <span class="phase-goal-tag">Abreise & Onboarding geklärt</span>
+                </div>
+              </div>
+              <div class="phase-tasks">
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>I-20 Formular beantragen</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>SEVIS Gebühr entrichten & Botschaftstermin buchen</div>
+                <div class="phase-task-item"><span class="phase-task-bullet"></span>Flug und Krankenversicherung koordinieren</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT IS INCLUDED (FEATURES GRID) -->
+    <section class="features-section reveal-on-scroll" id="features">
+      <div class="container">
+        <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <span class="eyebrow">Das System</span>
+          <h2 class="section-title">Alles, was du für dein US-Recruiting brauchst</h2>
+          <p class="section-subtitle">
+            Keine theoretischen PDF-Bibliotheken. Wir geben dir funktionierende, interaktive Werkzeuge und das entscheidende ehrliche Feedback von Experten, die die Denkweise der US-Coaches in- und auswendig kennen.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card">
+            <div class="feat-icon" aria-hidden="true">🎬</div>
+            <div>
+              <h3>Video-Feedback & Analyse</h3>
+              <p>Dein Video ist deine stärkste Waffe. Wir korrigieren Szenenschnitte, grafische Hervorhebungen und sorgen dafür, dass Coaches deine Qualitäten in den ersten Sekunden erkennen.</p>
+            </div>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card blue">
+            <div class="feat-icon" aria-hidden="true">📊</div>
+            <div>
+              <h3>Notion Coach-Tracker</h3>
+              <p>Dein persönliches Dashboard und CRM. Verwalte deine Target-Schulen, tracke gesendete E-Mails, offene Antworten, Zoom-Termine und vergleiche finanzielle Angebote sauber an einem Ort.</p>
+            </div>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card">
+            <div class="feat-icon" aria-hidden="true">✉️</div>
+            <div>
+              <h3>Coach E-Mail & DM Vorlagen</h3>
+              <p>Schluss mit unbeantworteten Spam-Mails. Nutze unsere präzise ausformulierten, englischen Anschreiben für E-Mail und Social Media, die nachweislich die Antwortraten von US-Coaches maximieren.</p>
+            </div>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-card blue">
+            <div class="feat-icon" aria-hidden="true">🤝</div>
+            <div>
+              <h3>Skool-Community & Support</h3>
+              <p>Lerne nicht isoliert. Tausche dich mit anderen ambitionierten Spielern aus, nimm an wöchentlichen Q&A-Sessions teil und erhalte direkte Antworten auf all deine Fragen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FIT SECTION (WHO IT IS FOR / NOT FOR) -->
+    <section class="reveal-on-scroll" id="fit">
+      <div class="container">
+        <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <span class="eyebrow">Der Realitätscheck</span>
+          <h2 class="section-title">Für wen ist BetOnU gedacht?</h2>
+          <p class="section-subtitle">
+            Wir glauben an absolute Transparenz. BetOnU ist kein Zaubertrank und keine passive Vermittlungsagentur. Es ist ein System für Macher.
+          </p>
+        </div>
+
+        <div class="fit-grid">
+          <!-- FOR -->
+          <div class="fit-panel for">
+            <h3>Dieses System ist perfekt für dich, wenn...</h3>
+            <ul class="fit-list">
+              <li class="fit-item">
+                <span class="fit-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="fit-text-main">Du bereit bist, selbst hart zu arbeiten</div>
+                  <div class="fit-text-sub">Du schreibst deine E-Mails selbst, bereitest dich auf Gespräche vor und nimmst den Prozess aktiv in die Hand.</div>
+                </div>
+              </li>
+              <li class="fit-item">
+                <span class="fit-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="fit-text-main">Du ein realistischer US-Kandidat bist</div>
+                  <div class="fit-text-sub">Du zielst auf D1, D2, NAIA oder JUCO ab. Du verstehst, dass jede dieser Divisionen exzellenten Fußball und fantastische Karrierechancen bietet.</div>
+                </div>
+              </li>
+              <li class="fit-item">
+                <span class="fit-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="fit-text-main">Du 3.000 € — 5.000 € sparen willst</div>
+                  <div class="fit-text-sub">Du investierst lieber deine eigene Energie und einen Bruchteil des Geldes, anstatt eine teure Agentur für Standard-Mails zu bezahlen.</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- NOT FOR -->
+          <div class="fit-panel not">
+            <h3>Dieses System ist ungeeignet für dich, wenn...</h3>
+            <ul class="fit-list">
+              <li class="fit-item">
+                <span class="fit-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="fit-text-main">Du eine passive Rundum-Sorglos-Vermittlung suchst</div>
+                  <div class="fit-text-sub">Wenn du willst, dass jemand anderes den gesamten Schreibkram erledigt und du dich nur zurücklehnst, ist eine teure Agentur die bessere Wahl.</div>
+                </div>
+              </li>
+              <li class="fit-item">
+                <span class="fit-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="fit-text-main">Du Garantien für Vollstipendien erwartest</div>
+                  <div class="fit-text-sub">Niemand kann dir ein Stipendium garantieren — College-Coaches allein entscheiden über ihr Budget. Wer dir Garantien gibt, agiert unseriös.</div>
+                </div>
+              </li>
+              <li class="fit-item">
+                <span class="fit-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="fit-text-main">Du keine Zeit in deine Zukunft investieren willst</div>
+                  <div class="fit-text-sub">Das System funktioniert nur, wenn du den Tracker pflegst, dein Video schneidest und die Vorlagen auch wirklich verschickst.</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section class="pricing-section reveal-on-scroll" id="pricing">
+      <div class="container">
+        <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <span class="eyebrow">Ehrliche Preise</span>
+          <h2 class="section-title">Zwei klare Wege in die USA</h2>
+          <p class="section-subtitle">
+            Keine versteckten Gebühren, keine Provisionen auf dein späteres Stipendium. Wähle die Option, die perfekt zu deiner Bereitschaft für eigenständige Arbeit passt.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Core DIY Plan -->
+          <div class="price-card">
+            <h3>Core DIY System</h3>
+            <div class="price-subtitle">Für selbstständige Macher</div>
+            <div class="price-row">
+              <span class="price-currency">€</span>
+              <span class="price-num">199</span>
+              <span class="price-period">einmalig</span>
+            </div>
+            <button class="btn btn-outline price-btn btn-cta-open" type="button">Core freischalten</button>
+            <div class="price-features-title">Was enthalten ist:</div>
+            <ul class="price-features-list">
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Kompletter Skool-Academy Zugang</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Notion Coach Outreach Tracker</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Alle E-Mail- & DM-Outreach Vorlagen</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Schritt-für-Schritt Leitfäden (Visum, Eligibility)</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Mitgliedschaft in der Spieler-Community</li>
+              <li class="price-feat-item inactive"><span class="price-feat-dot"></span>Persönliches 1-on-1 Video-Feedback</li>
+              <li class="price-feat-item inactive"><span class="price-feat-dot"></span>Persönliche Target School Review</li>
+            </ul>
+          </div>
+
+          <!-- Premium Review Plan -->
+          <div class="price-card premium">
+            <h3>Premium Review</h3>
+            <div class="price-subtitle">Mit professionellem Experten-Feedback</div>
+            <div class="price-row">
+              <span class="price-currency">€</span>
+              <span class="price-num">799</span>
+              <span class="price-period">einmalig</span>
+            </div>
+            <button class="btn btn-green price-btn btn-cta-open" type="button">Premium freischalten</button>
+            <div class="price-features-title">Alles aus Core, plus:</div>
+            <ul class="price-features-list">
+              <li class="price-feat-item"><span class="price-feat-dot"></span>1-on-1 Profil- & Noten-Review (GPA Berechnung)</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Professionelles Highlight-Video Feedback & Schnittplan</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Gemeinsame Validierung deiner Target-Schul-Auswahl</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Simulationsgespräch vor deinen ersten Zoom-Calls</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Priorisierter WhatsApp-Support für deine Fragen</li>
+              <li class="price-feat-item"><span class="price-feat-dot"></span>Unterstützung bei der Stipendien-Verhandlung</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="reveal-on-scroll" id="faq">
+      <div class="container">
+        <div style="text-align: center; display: flex; flex-direction: column; align-items: center;">
+          <span class="eyebrow">Fragen & Antworten</span>
+          <h2 class="section-title">Häufig gestellte Fragen von Spielern und Eltern</h2>
+          <p class="section-subtitle">
+            Wir wissen, dass der US College-Prozess am Anfang erdrückend wirkt. Hier findest du ehrliche und direkte Antworten.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <!-- FAQ 1 -->
+          <div class="faq-card">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-title">Ist BetOnU seriös und regelkonform mit NCAA/NAIA?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p>Ja, absolut. Traditionelle Vermittlungsagenturen agieren oft in einer Grauzone, da die NCAA extrem strenge Regeln bezüglich professioneller Sportvermittler hat (insbesondere bezüglich erfolgsbasierter Provisionen). BetOnU ist keine Vermittlung, sondern ein Bildungsprogramm. Wir stellen dir Software, Bildungsmaterialien, Vorlagen und Feedback zur Verfügung, mit denen du dich absolut regelkonform selbst präsentierst. Dies schützt deine Spielberechtigung (Amateurstatus) in den USA zu 100%.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-card">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-title">Warum ist BetOnU so viel günstiger als eine klassische Agentur?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p>Klassische Agenturen verlangen viel Geld, um manuelle und repetitive Aufgaben für dich zu erledigen — zum Beispiel das Absenden von E-Mails an Hunderte von Coaches in ihrem eigenen Namen. Wir haben dieses Wissen in eine digitale Akademie übersetzt und stellen dir hocheffiziente Tracking-Tools zur Verfügung. Weil du die E-Mails selbst versendest, sparen wir enorm viel Arbeitszeit ein. Diesen Preisvorteil geben wir direkt an dich weiter. Du sparst Tausende von Euro, indem du einen Bruchteil dieser Arbeit selbst übernimmst.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-card">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-title">Bekomme ich eine Stipendien-Garantie?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p>Nein. College-Coaches allein vergeben Stipendien basierend auf sportlicher Qualität, akademischen Noten, Roster-Bedarf und ihrem eigenen jährlichen Teambudget. Wer dir eine Garantie auf ein Stipendium gibt, handelt hochgradig unseriös. Was wir dir garantieren, ist das bestmögliche System und Werkzeuge, um deine Chancen maximal zu steigern. Mit einem gut strukturierten Highlight-Video und systematischem Outreach erhält fast jeder geeignete Spieler realistische Angebote.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-card">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-title">Ich habe noch kein gutes Highlight-Video. Was kann ich tun?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p>Keine Sorge. Genau dafür ist Phase 2 da. Wir erklären dir detailliert, wie du mit deinem Smartphone oder Kameraszenen aus deinen Spielen das richtige Rohmaterial sammelst. In unserer Premium-Stufe analysieren wir dein Videomaterial Sekunde für Sekunde und erstellen dir einen exakten Schnittplan, damit dein Video die Aufmerksamkeit der Coaches sofort fesselt.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-card">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span class="faq-title">Welche Rolle spielen meine schulischen Noten?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-content">
+                <p>Deine schulischen Noten sind fast genauso wichtig wie deine sportliche Leistung. In den USA gibt es strenge akademische Mindeststandards (GPA). Ein besserer Notendurchschnitt öffnet dir nicht nur Türen zu besseren Unis, sondern qualifiziert dich auch für akademische Zusatzstipendien. Wir erklären dir genau, wie dein GPA berechnet wird, welche Übersetzungen du benötigst und wie du deine akademische Spielberechtigung sicherstellst.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BOX -->
+    <section class="cta-section reveal-on-scroll">
+      <div class="container">
+        <div class="cta-box">
+          <h2>Bist du bereit, deine Zukunft selbst in die Hand zu nehmen?</h2>
+          <p class="cta-text">
+            Bewirb dich jetzt für unseren exklusiven Beta-Launch und sichere dir deinen Zugang zum BetOnU DIY Recruiting-System.
+          </p>
+          <button class="btn btn-green btn-cta-open" type="button">Jetzt für Beta bewerben</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="index.html">
+            <span class="brand-dot"></span>
+            <span>BetOnU</span>
+          </a>
+          <p class="footer-desc">
+            BetOnU ist das führende DIY-Recruiting-Bildungssystem für europäische Fußballer. Wir sind keine Agentur, sondern befähigen dich, deine US-College-Karriere eigenständig und erfolgreich zu starten.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produkt.html">Produkt & Preise</a></li>
+            <li><a href="wie-es-funktioniert.html">Die BetOnU Methode</a></li>
+            <li><a href="fuer-eltern.html">Für Eltern</a></li>
+            <li><a href="erfahrungen.html">Erfahrungen & Berichte</a></li>
+            <li><a href="about.html">Über uns</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Wissen & Ressourcen</h4>
+          <ul class="footer-links">
+            <li><a href="college-soccer-101.html">College Soccer 101</a></li>
+            <li><a href="rekrutierungsprozess.html">Rekrutierungsprozess</a></li>
+            <li><a href="stipendien-und-kosten.html">Stipendien & Kosten</a></li>
+            <li><a href="college-leben.html">College-Leben</a></li>
+            <li><a href="faq.html">Häufige Fragen (FAQ)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BetOnU. Alle Rechte vorbehalten.</p>
+        <p class="footer-desc" style="max-width: 480px; text-align: right; margin-top: 0; font-size: 11px;">
+          Disclaimer: BetOnU ist ein Bildungsdienstleister. Wir garantieren keine College-Zulassung, Visa-Erteilung oder Stipendien-Angebote. Der sportliche und akademische Erfolg hängt vom individuellen Einsatz ab.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- INTERACTIVE BETA APPLICATION MODAL -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">Bewerbung für den Beta-Launch</h3>
+        <button class="modal-close" id="modalCloseBtn" aria-label="Schließen" type="button">×</button>
+      </div>
+      
+      <!-- FORM BODY -->
+      <form id="betaForm" method="POST" action="#">
+        <div class="modal-body" id="modalFormBody">
+          <p style="font-size: 13px; color: var(--muted); margin-bottom: 20px; line-height: 1.5;">
+            Wir wählen unsere Beta-Teilnehmer sorgfältig aus, um eine intensive Betreuung und maximale Erfolgsraten zu sichern. Fülle die Angaben wahrheitsgemäß aus.
+          </p>
+          
+          <div class="form-group">
+            <label for="applicantName">Vollständiger Name *</label>
+            <input class="form-control" id="applicantName" type="text" placeholder="z.B. Max Mustermann" required>
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantEmail">E-Mail-Adresse *</label>
+            <input class="form-control" id="applicantEmail" type="email" placeholder="max@email.de" required>
+          </div>
+
+          <div style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 12px;">
+            <div class="form-group">
+              <label for="applicantAge">Alter *</label>
+              <input class="form-control" id="applicantAge" type="number" min="15" max="25" placeholder="18" required>
+            </div>
+            <div class="form-group">
+              <label for="applicantPosition">Hauptposition *</label>
+              <input class="form-control" id="applicantPosition" type="text" placeholder="z.B. Innenverteidiger" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="applicantClub">Aktueller Verein & Spielklasse *</label>
+            <input class="form-control" id="applicantClub" type="text" placeholder="z.B. FC Musterstadt, Landesliga U19" required>
+          </div>
+
+          <div class="form-group">
+            <label for="applicantVideo">Link zum Highlight-Video (optional)</label>
+            <input class="form-control" id="applicantVideo" type="url" placeholder="z.B. YouTube, Vimeo oder Hudl Link">
+            <span class="form-help">Wenn vorhanden, erhöht ein Video deine Chancen auf schnelle Zusage erheblich.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="applicantMotivation">Warum bist du bereit, selbst Arbeit in dein US-Recruiting zu investieren? *</label>
+            <textarea class="form-control" id="applicantMotivation" placeholder="Erzähle uns kurz, warum du auf dich selbst setzt..." required></textarea>
+          </div>
+        </div>
+
+        <div class="modal-footer" id="modalFormFooter">
+          <button class="btn btn-outline" id="modalCancelBtn" type="button">Abbrechen</button>
+          <button class="btn btn-green" id="modalSubmitBtn" type="submit">Bewerbung abschicken</button>
+        </div>
+      </form>
+
+      <!-- SUCCESS STATE PANEL (HIDDEN BY DEFAULT) -->
+      <div class="success-panel" id="successPanel">
+        <span class="success-icon" aria-hidden="true">✓</span>
+        <h4>Bewerbung erfolgreich eingegangen!</h4>
+        <p>
+          Danke für deine Bewerbung, <strong id="successName">Spieler</strong>. Wir prüfen deine Angaben und dein Profil innerhalb der nächsten 48 Stunden. 
+        </p>
+        <p style="font-size: 13px; margin-top: 12px;">
+          Wir haben eine Bestätigung an <span id="successEmail" style="font-weight: 600; color: var(--green);">deine E-Mail</span> gesendet. Bereite schon mal dein Videomaterial vor!
+        </p>
+        <button class="btn btn-primary" id="successCloseBtn" style="margin-top: 24px; min-width: 160px;" type="button">Schließen</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

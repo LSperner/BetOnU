@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BetOnU – College Chancen- & Budgetrechner</title>
+    <!-- Google Fonts: Inter for clean readability, Outfit for modern athletic headlines -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Brand Header -->
+        <header class="app-header">
+            <div class="logo-container">
+                <span class="logo-accent">Bet</span><span class="logo-main">OnU</span>
+                <span class="logo-tagline">Budgetrechner</span>
+            </div>
+            <p class="header-intro">
+                Kalkuliere deinen Eigenanteil und gleiche ihn in Echtzeit mit dem Budget deiner Familie ab. 
+                Nimm deinen Weg ins US-College-Soccer selbst in die Hand. <strong>Bet on yourself!</strong>
+            </p>
+        </header>
+
+        <!-- Main Calculator Grid -->
+        <main class="calculator-grid">
+            
+            <!-- Left Column: Inputs -->
+            <section class="calculator-card inputs-card">
+                <div class="card-header border-accent">
+                    <span class="step-num">1</span>
+                    <h2>Kalkulations-Eingaben</h2>
+                </div>
+                
+                <form id="calculator-form" class="calculator-form" onsubmit="event.preventDefault();">
+                    
+                    <!-- Section: Uni Kosten -->
+                    <fieldset class="form-section">
+                        <legend>Hochschulkosten & Budget</legend>
+                        
+                        <div class="input-group">
+                            <label for="total-cost">
+                                Gesamtkosten der Uni pro Jahr (USD)
+                                <span class="label-info">Studiengebühren, Unterkunft, Verpflegung, Bücher, etc.</span>
+                            </label>
+                            <div class="input-wrapper prefix-dollar">
+                                <input type="number" id="total-cost" name="total-cost" value="45000" min="0" step="100" required>
+                                <span class="input-symbol">$</span>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="family-budget">
+                                Maximales Jahresbudget der Familie (USD)
+                                <span class="label-info">Der maximale Betrag, den deine Familie pro Jahr zahlen kann.</span>
+                            </label>
+                            <div class="input-wrapper prefix-dollar">
+                                <input type="number" id="family-budget" name="family-budget" value="18000" min="0" step="100" required>
+                                <span class="input-symbol">$</span>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Stipendien -->
+                    <fieldset class="form-section">
+                        <legend>Deine Stipendien & Zuschüsse</legend>
+                        
+                        <div class="input-group">
+                            <label for="athletic-scholarship">
+                                Sportstipendium (Athletic Scholarship)
+                                <span class="label-info">Vom Trainer angebotenes Sportstipendium.</span>
+                            </label>
+                            <div class="scholarship-input-row">
+                                <div class="input-wrapper prefix-dollar flex-grow">
+                                    <input type="number" id="athletic-scholarship" name="athletic-scholarship" value="20000" min="0" step="100">
+                                    <span id="athletic-symbol" class="input-symbol">$</span>
+                                </div>
+                                <div class="toggle-group">
+                                    <select id="athletic-type" name="athletic-type" aria-label="Währungseinheit für Sportstipendium">
+                                        <option value="usd" selected>USD ($)</option>
+                                        <option value="percent">Prozent (%)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <!-- Dynamic helper note under the scholarship slider / input -->
+                            <span id="athletic-converted-note" class="helper-note">Entspricht <strong>44%</strong> der Gesamtkosten</span>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="academic-scholarship">
+                                Akademisches Stipendium (Academic)
+                                <span class="label-info">Stipendium für deine schulischen Leistungen (GPA, SAT, etc.).</span>
+                            </label>
+                            <div class="input-wrapper prefix-dollar">
+                                <input type="number" id="academic-scholarship" name="academic-scholarship" value="8000" min="0" step="100">
+                                <span class="input-symbol">$</span>
+                            </div>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="other-aid">
+                                Sonstige Zuschüsse / Grants
+                                <span class="label-info">Zusätzliche Förderungen, Ersparnisse oder private Stipendien.</span>
+                            </label>
+                            <div class="input-wrapper prefix-dollar">
+                                <input type="number" id="other-aid" name="other-aid" value="2000" min="0" step="100">
+                                <span class="input-symbol">$</span>
+                            </div>
+                        </div>
+                    </fieldset>
+                </form>
+                
+                <div class="recruiting-notice">
+                    <p>💡 <strong>Wichtiger Recruiting-Hinweis:</strong> Die meisten internationalen Spieler erhalten eine Kombination aus sportlichen und akademischen Stipendien. Je besser deine Schulnoten sind, desto leichter lässt sich ein hoher Eigenanteil reduzieren!</p>
+                </div>
+            </section>
+            
+            <!-- Right Column: Outputs -->
+            <section class="calculator-card outputs-card">
+                <div class="card-header border-accent">
+                    <span class="step-num">2</span>
+                    <h2>Berechnung & Budget-Status</h2>
+                </div>
+
+                <!-- Status Traffic Light Header -->
+                <div class="status-header-box">
+                    <span class="status-label">Budget-Ampel:</span>
+                    <span id="status-badge" class="status-badge">Im Budget</span>
+                </div>
+
+                <!-- Major Calculations Block -->
+                <div class="calculation-summary">
+                    <div class="output-item primary">
+                        <span class="output-label">Dein jährlicher Eigenanteil:</span>
+                        <div id="out-of-pocket" class="output-value">$15.000</div>
+                        <span class="output-subtext">Dieser Betrag verbleibt pro Jahr für deine Familie.</span>
+                    </div>
+                    
+                    <div class="output-divider"></div>
+                    
+                    <div class="output-item secondary">
+                        <span class="output-label">Gesamtkosten über 4 Jahre:</span>
+                        <div id="total-4-years" class="output-value-secondary">$60.000</div>
+                        <span class="output-subtext">Geschätzter Gesamtaufwand für das Bachelorstudium (4 Jahre).</span>
+                    </div>
+                </div>
+
+                <!-- Visual Charts Section -->
+                <div class="visuals-section">
+                    
+                    <!-- Chart 1: Cost Breakdown Stacked Bar -->
+                    <div class="chart-container">
+                        <h3 class="chart-title">Visuelle Kostenaufteilung (pro Jahr)</h3>
+                        <div class="stacked-bar-container">
+                            <div class="stacked-bar">
+                                <div id="bar-athletic" class="bar-segment athletic-color">Sport</div>
+                                <div id="bar-academic" class="bar-segment academic-color">Akad.</div>
+                                <div id="bar-other" class="bar-segment other-color">Sonst.</div>
+                                <div id="bar-eigenanteil" class="bar-segment eigenanteil-color eigenanteil-dot">Eigen.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="legend-grid">
+                            <div class="legend-item">
+                                <span class="legend-dot athletic-color"></span>
+                                <span class="legend-label">Sport-Stipendium:</span>
+                                <span class="legend-values"><strong id="legend-athletic-val">$0</strong> (<span id="legend-athletic-pct">0%</span>)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot academic-color"></span>
+                                <span class="legend-label">Akad. Stipendium:</span>
+                                <span class="legend-values"><strong id="legend-academic-val">$0</strong> (<span id="legend-academic-pct">0%</span>)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot other-color"></span>
+                                <span class="legend-label">Sonst. Zuschüsse:</span>
+                                <span class="legend-values"><strong id="legend-other-val">$0</strong> (<span id="legend-other-pct">0%</span>)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-dot eigenanteil-dot"></span>
+                                <span class="legend-label">Jährlicher Eigenanteil:</span>
+                                <span class="legend-values"><strong id="legend-eigenanteil-val">$0</strong> (<span id="legend-eigenanteil-pct">0%</span>)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Chart 2: Budget Comparison Bar -->
+                    <div class="chart-container">
+                        <h3 class="chart-title">Budget-Abgleich (Eigenanteil vs. Limit)</h3>
+                        <div class="comparison-bar-wrapper">
+                            <div class="comparison-track">
+                                <div id="comparison-fill" class="comparison-fill"></div>
+                                <div class="budget-marker" style="left: 80%;">
+                                    <span class="marker-label">Budget-Limit</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="comparison-labels">
+                            <span class="eigenanteil-lbl">Eigenanteil: <strong id="comparison-eigenanteil-val">$15.000</strong></span>
+                            <span class="budget-lbl">Limit: <strong id="comparison-budget-val">$18.000</strong></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Custom German Advice Box -->
+                <div class="advice-box" id="advice-box">
+                    <div class="advice-icon-wrapper">
+                        <span class="advice-icon">💡</span>
+                    </div>
+                    <div class="advice-content">
+                        <h4 id="advice-title" class="advice-title">Finanziell voll im grünen Bereich!</h4>
+                        <p id="advice-text" class="advice-text">
+                            Lade deine Werte, um eine persönliche Einschätzung zu sehen.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Brand Footer -->
+        <footer class="app-footer">
+            <p class="footer-cta">
+                Verlass dich nicht auf teure Vermittlungsagenturen. Lerne das System, baue dein Profil auf und nimm den Kontakt zu Coaches selbst in die Hand.
+            </p>
+            <span class="footer-brand">BetOnU &copy; 2026. Bet on yourself.</span>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

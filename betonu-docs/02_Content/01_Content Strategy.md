@@ -62,6 +62,14 @@ NOT:
 
 ---
 
+## German-Speaking (DACH) Localized Focus
+- **DACH Region Target**: All content copy, examples, and messaging are strictly focused on players from Germany, Austria, and Switzerland (DACH).
+- **Overcoming Skepticism**: German families are highly risk-averse and skeptical of high-ticket agencies making grand claims about D1 US scholarships. Content must position BetOnU as a humble, realistic DIY operating system.
+- **DACH Academic Translations**: Provide direct guidance translating German school degrees (Abitur, Fachabitur) to US eligibility equivalents, and explain English language requirements (TOEFL, IELTS, Duolingo).
+- **Club Level Matching**: Map German league levels (Landesliga, Verbandsliga, Oberliga, Regionalliga, U19 Bundesliga) directly to realistic US equivalents (D2, NAIA, JUCO, lower-D1) so candidates have practical expectations.
+
+---
+
 ## Conversion
 Move users toward:
 - following the brand

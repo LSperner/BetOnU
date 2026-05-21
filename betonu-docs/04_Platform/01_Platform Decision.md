@@ -20,70 +20,71 @@ Purpose:
 
 ---
 
-## Circle / Skool
+## Skool (MVP Portal)
 Purpose:
-- Community
-- Learning modules
-- Accountability
-- Feedback
-- Progress tracking
-- Phase unlocking
+- Community discussion feed
+- Classroom hosting of the 5 recruiting phases
+- Basic gamified progress & leaderboards
+- Accountability & peer feedback
 
 ---
 
-## External Tracking System
+## Circle (Migration Target)
 Purpose:
-- Coach tracking
-- Outreach organization
-- Recruiting workflow management
+- Professional, branded premium hub (future)
+- Dedicated spaces for each recruiting phase
+- Structured feedback pipelines
+- Advanced space-level gating and access control
 
-Potential Tools:
-- Notion
-- Airtable
-- Future custom dashboard
+---
+
+## External Tracking System (Notion)
+Purpose:
+- Coach tracking database
+- Outreach workflow tracking
+- Template and document storage (shared via Notion link)
 
 ---
 
 # Why Not Build a Full SaaS Immediately?
 
 ## Reasons
-- Faster launch
-- Lower complexity
-- Faster validation
-- Focus on user results first
-- Avoid unnecessary development
+- Zero software development overhead
+- Fastest validation of core DIY recruiting offer
+- Flexible iterations on course phases based on initial German cohort feedback
+- Low maintenance and minimal capital risk (budget-friendly Skool start)
 
 ---
 
 # Long-Term Vision
 
-## Phase 1
-Community + structured system.
+## Phase 1: MVP Launch (Skool)
+Focus on budget-efficiency and fast validation. Deliver the 5 recruiting phases via Skool Classroom, coordinate community Q&A in discussion categories, share Notion templates for outreach tracking, and run backend automation through GoHighLevel.
 
 ---
 
-## Phase 2
-Improved recruiting workflow tools.
+## Phase 2: Growth & Migration (Circle)
+Once the offer is validated and early revenue supports Circle's higher subscription tier, migrate to Circle. Utilize custom spaces for each phase, create automated unlock flows, and build a more premium, branded portal experience.
 
 ---
 
-## Phase 3
-Potential custom dashboard or web-app.
+## Phase 3: Automation & Custom Web-App (SaaS)
+Develop custom web-based recruiting tools (e.g. an interactive player profile builder or a native coach outreach tracker) integrated directly into our hub.
 
 ---
 
 # Current Priority
 
-1. Content
-2. Community
-3. Offer validation
-4. User results
-5. Feedback loops
+1. Strictly German-speaking audience outreach & content
+2. Skool MVP launch and onboarding
+3. High-quality DIY recruiting guidance delivery
+4. Action-based feedback validation
+5. Premium support capacity assessment
 
 NOT:
-- complex software development
+- Complex software development
 
 ---
 
 # Goal of the Platform Strategy
-Launch fast while still building a scalable foundation.
+Launch fast, keep overhead low with a Skool-based MVP, and scale into a custom premium Circle experience without overbuilding too early.

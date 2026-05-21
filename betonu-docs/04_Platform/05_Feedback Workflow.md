@@ -72,11 +72,10 @@ Feedback includes:
 # Submission Methods
 
 ## Potential MVP Methods
-- Circle posts
-- private forms
-- Airtable forms
-- Notion forms
-- Google Forms
+- **Skool community posts** (MVP) in the designated "Feedback Submissions" category.
+- **Circle posts** (future migration) in the specific "# Profile Reviews" or "# Video Reviews" spaces.
+- **GoHighLevel Custom Forms** (embedded on the dashboard for direct database routing).
+- Google Forms / Tally (easy, low-friction link submission).
 
 ---
 

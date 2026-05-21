@@ -19,6 +19,7 @@ AI should treat decisions in this folder as higher priority than general ideas, 
 - 04_Pricing Decisions.md
 - 05_Brand Decisions.md
 - 06_Launch Decisions.md
+- 07_Open_Questions.md
 
 ---
 

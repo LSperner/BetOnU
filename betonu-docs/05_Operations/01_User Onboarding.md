@@ -59,7 +59,7 @@ Help users understand:
 
 ## User Actions
 - create account
-- access Circle/Platform
+- access Skool (MVP) or Circle (future migration)
 - complete profile
 
 ---

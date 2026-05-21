@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Erfahrungen &amp; Fallstudien | BetOnU DIY Recruiting</title>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <div class="header-wrapper" id="headerWrapper">
+    <header class="site-header" id="siteHeader">
+      <a class="brand-mark" href="index.html" aria-label="BetOnU Startseite">
+        <span class="brand-dot"></span>
+        <span>BetOnU</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="produkt.html">Produkt &amp; Preise</a>
+        <a class="nav-link" href="wie-es-funktioniert.html">Methode</a>
+        <a class="nav-link" href="fuer-eltern.html">Für Eltern</a>
+        <a class="nav-link" href="erfahrungen.html">Erfahrungen</a>
+        <a class="nav-link" href="ressourcen.html">Ressourcen</a>
+        <a class="nav-link" href="about.html">Über uns</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <button class="btn btn-primary btn-cta-open" id="navCtaBtn" type="button">Beta freischalten</button>
+        <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menü öffnen" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="top" style="padding-top: 160px; padding-bottom: 80px; text-align: center;">
+    <div class="container">
+      <span class="eyebrow">Praxis-Beispiele</span>
+      <h1 class="section-title" style="margin: 0 auto 24px auto;">Strukturierte Spieler-Fallstudien &amp; Profile</h1>
+      <p class="section-subtitle" style="margin: 0 auto 40px auto;">
+        Transparenz steht bei uns an oberster Stelle. Wir verzichten auf gekaufte oder erfundene Agentur-Testimonials. Lerne stattdessen an realitätsnahen Profil-Archetypen, welche Wege im US-College-Recruiting wirklich funktionieren.
+      </p>
+    </div>
+  </section>
+
+  <!-- ARCHETYPES GRID -->
+  <section style="background-color: var(--surface-soft); padding: 80px 0;">
+    <div class="container">
+      <h2 style="font-size: 32px; text-align: center; margin-bottom: 48px;">Typische Profil-Archetypen &amp; ihre Ergebnisse</h2>
+      
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 60px;">
+        
+        <!-- Case A -->
+        <div class="glass-panel" style="padding: 30px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="status-badge status-green-glow" style="margin-bottom: 16px; display: inline-block;">Archetyp A: Der NLZ-Stürmer</span>
+            <h3 style="font-size: 20px; margin-bottom: 12px;">NCAA Division 1 / D2 Spitze</h3>
+            <ul style="list-style: none; padding: 0; margin: 0 0 20px 0; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted);">
+              <li><strong>Sportliches Niveau:</strong> U19-Bundesliga / Regionalliga Jugend</li>
+              <li><strong>Akademischer Schnitt:</strong> Abitur (Notenschnitt 2,4 / GPA 3.0)</li>
+              <li><strong>Recruiting-Strategie:</strong> Proaktiver D1-Outreach, Fokus auf spielstarke D2-Spitzenschulen.</li>
+              <li><strong>Typisches Ergebnis:</strong> 70-80% Sportstipendium an D2-Spitzenschule, verbleibender Eigenanteil durch akademisches Stacking auf ca. 8.000 $/Jahr gesenkt.</li>
+            </ul>
+          </div>
+          <span style="font-size: 11px; font-weight: 700; color: var(--green); text-transform: uppercase;">Sportfokus: Extrem hoch</span>
+        </div>
+
+        <!-- Case B -->
+        <div class="glass-panel" style="padding: 30px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="status-badge status-yellow" style="margin-bottom: 16px; display: inline-block; color: var(--ink);">Archetyp B: Der Allrounder</span>
+            <h3 style="font-size: 20px; margin-bottom: 12px;">NCAA D2 / NAIA / D3 Stacking</h3>
+            <ul style="list-style: none; padding: 0; margin: 0 0 20px 0; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted);">
+              <li><strong>Sportliches Niveau:</strong> U19-Landesliga / Westfalenliga / Verbandsliga</li>
+              <li><strong>Akademischer Schnitt:</strong> Abitur (Notenschnitt 1,5 / GPA 3.8)</li>
+              <li><strong>Recruiting-Strategie:</strong> Massiver Outreach an D2 &amp; NAIA, Fokus auf private D3-Unis mit exzellenten Academic Aid Packages.</li>
+              <li><strong>Typisches Ergebnis:</strong> 30% Sportstipendium kombiniert mit massivem akademischen Leistungsstipendium. Eigenanteil oft unter 5.000 $/Jahr!</li>
+            </ul>
+          </div>
+          <span style="font-size: 11px; font-weight: 700; color: var(--blue); text-transform: uppercase;">Notenfokus: Extrem wertvoll</span>
+        </div>
+
+        <!-- Case C -->
+        <div class="glass-panel" style="padding: 30px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="status-badge status-red" style="margin-bottom: 16px; display: inline-block; color: white;">Archetyp C: Der Spätberufene</span>
+            <h3 style="font-size: 20px; margin-bottom: 12px;">Junior College (JUCO) Gateway</h3>
+            <ul style="list-style: none; padding: 0; margin: 0 0 20px 0; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: var(--muted);">
+              <li><strong>Sportliches Niveau:</strong> Bezirksliga / Kreisliga Spitze</li>
+              <li><strong>Akademischer Schnitt:</strong> Fachabitur (Notenschnitt 3,2 / GPA 2.0)</li>
+              <li><strong>Recruiting-Strategie:</strong> Gezielter Outreach an NJCAA Division 1 &amp; NAIA Programme zur sportlichen und akademischen Empfehlung.</li>
+              <li><strong>Typisches Ergebnis:</strong> 2 Jahre an einem starken, extrem günstigen Junior College in Kansas. Nach hervorragenden Leistungen Transfer mit D2-Vollstipendium.</li>
+            </ul>
+          </div>
+          <span style="font-size: 11px; font-weight: 700; color: var(--amber); text-transform: uppercase;">Gateway: Perfekt für Quereinsteiger</span>
+        </div>
+
+      </div>
+
+      <div class="recruiting-notice" style="max-width: 900px; margin: 0 auto; padding: 24px; text-align: left;">
+        <strong>Wichtiger Transparenz-Hinweis:</strong> Die oben aufgeführten Fallbeispiele dienen der Veranschaulichung realistischer Szenarien im US-Recruiting. BetOnU garantiert unter keinen Umständen bestimmte Stipendiensätze, finanzielle Angebote oder Roster-Plätze. Jede Zulassung und jedes Stipendienangebot ist das Ergebnis einer individuellen, direkten Verhandlung zwischen dem Spieler und der jeweiligen Universität.
+      </div>
+    </div>
+  </section>
+
+  <!-- BENCHMARKS AND TRUTHS -->
+  <section style="padding: 80px 0;">
+    <div class="container" style="max-width: 900px; text-align: left;">
+      <h2 style="font-size: 32px; text-align: center; margin-bottom: 40px;">Ehrliche Rekrutierungs-Benchmarks</h2>
+      
+      <div class="advice-box" style="margin-bottom: 24px;">
+        <div class="advice-icon-wrapper"><span class="advice-icon">📊</span></div>
+        <div class="advice-content">
+          <h4 class="advice-title">Die 70%-Realität</h4>
+          <p class="advice-text">
+            Über 85% aller internationalen College-Spieler in den USA haben ein Teilstipendium (zwischen 40% und 85%). Ein echtes "Full Ride" (100% Abdeckung aller Kosten inklusive Unterkunft) ist für Erstsemester extrem selten und bleibt fast ausschließlich absoluten Top-Talenten aus NLZs oder Jugend-Nationalmannschaften vorbehalten. Lass dir von Agenturen nichts anderes einreden!
+          </p>
+        </div>
+      </div>
+
+      <div class="advice-box">
+        <div class="advice-icon-wrapper"><span class="advice-icon">🎓</span></div>
+        <div class="advice-content">
+          <h4 class="advice-title">Warum Noten das sicherste Stipendium sind</h4>
+          <p class="advice-text">
+            Ein Sportstipendium kann durch Verletzungen, Trainerwechsel oder Leistungseinbrüche schwanken. Ein akademisches Leistungsstipendium hingegen bleibt in der Regel für die vollen 4 Jahre festgeschrieben, solange du deinen Notenschnitt an der Universität hältst. Daher ist der schulische Fleiß deine beste Versicherung!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" style="background: linear-gradient(135deg, var(--green-soft) 0%, var(--blue-soft) 100%); text-align: center; padding: 80px 0;">
+    <div class="container">
+      <h2 style="font-size: 32px; margin-bottom: 16px;">Starte deine eigene Fallstudie!</h2>
+      <p style="color: var(--muted); max-width: 600px; margin: 0 auto 32px auto; font-size: 16px;">
+        Nimm deine Rekrutierung selbst in die Hand. Trage dich jetzt in unsere Beta ein und beginne strukturiert an deinem Erfolg zu arbeiten.
+      </p>
+      <button class="btn btn-green btn-cta-open" type="button">Beta freischalten</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="index.html">
+            <span class="brand-dot"></span>
+            <span>BetOnU</span>
+          </a>
+          <p class="footer-desc">
+            BetOnU ist das führende DIY-Recruiting-Bildungssystem für europäische Fußballer. Wir sind keine Agentur, sondern befähigen dich, deine US-College-Karriere eigenständig und erfolgreich zu starten.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produkt.html">Produkt &amp; Preise</a></li>
+            <li><a href="wie-es-funktioniert.html">Die BetOnU Methode</a></li>
+            <li><a href="fuer-eltern.html">Für Eltern</a></li>
+            <li><a href="erfahrungen.html">Erfahrungen &amp; Berichte</a></li>
+            <li><a href="about.html">Über uns</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Wissen &amp; Ressourcen</h4>
+          <ul class="footer-links">
+            <li><a href="college-soccer-101.html">College Soccer 101</a></li>
+            <li><a href="rekrutierungsprozess.html">Rekrutierungsprozess</a></li>
+            <li><a href="stipendien-und-kosten.html">Stipendien &amp; Kosten</a></li>
+            <li><a href="college-leben.html">College-Leben</a></li>
+            <li><a href="faq.html">Häufige Fragen (FAQ)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BetOnU. Alle Rechte vorbehalten.</p>
+        <p class="footer-desc" style="max-width: 480px; text-align: right; margin-top: 0; font-size: 11px;">
+          Disclaimer: BetOnU ist ein Bildungsdienstleister. We garantieren keine College-Zulassung, Visa-Erteilung oder Stipendien-Angebote. Der sportliche und akademische Erfolg hängt vom individuellen Einsatz ab.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- APPLICATION MODAL OVERLAY -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Modal schließen" type="button">&times;</button>
+      
+      <!-- Primary View: The Form -->
+      <div class="modal-form-body" id="modalFormBody">
+        <h3 id="modalTitle">Beta-Zugang sichern</h3>
+        <p class="modal-intro">
+          BetOnU startet in Kürze die exklusive Beta-Testphase für ambitionierte Spieler. Trage dich jetzt ein, um als einer der Ersten Zugriff zu erhalten.
+        </p>
+        <form class="beta-application-form" id="betaForm">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantName">Dein Name *</label>
+              <input id="applicantName" placeholder="Z.B. Lukas Schmidt" required type="text">
+            </div>
+            <div class="form-group">
+              <label for="applicantEmail">E-Mail-Adresse *</label>
+              <input id="applicantEmail" placeholder="Z.B. lukas@soccer.de" required type="email">
+            </div>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantAge">Geburtsjahr *</label>
+              <input id="applicantAge" max="2015" min="2004" placeholder="Z.B. 2008" required type="number">
+            </div>
+            <div class="form-group">
+              <label for="applicantPosition">Hauptposition *</label>
+              <select id="applicantPosition" required>
+                <option disabled selected value="">Wählen...</option>
+                <option value="goalkeeper">Torwart</option>
+                <option value="defender">Abwehrspieler</option>
+                <option value="midfielder">Mittelfeldspieler</option>
+                <option value="winger">Außenspieler</option>
+                <option value="striker">Stürmer</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantClub">Aktueller Verein &amp; Spielklasse *</label>
+            <input id="applicantClub" placeholder="Z.B. FC Köln U17, Westfalenliga" required type="text">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantVideo">Link zum Highlight-Video (optional)</label>
+            <input id="applicantVideo" placeholder="Z.B. YouTube, Vimeo, Veo Link" type="url">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantMotivation">Warum bist du ein perfekter DIY-Kandidat? (optional)</label>
+            <textarea id="applicantMotivation" placeholder="Erzähle uns kurz von deinen US-Zielen..."></textarea>
+          </div>
+          
+          <div class="form-privacy-note">
+            Mit Absenden dieses Formulars stimmst du zu, dass wir deine Daten zur Bearbeitung der Beta-Bewerbung speichern. Keine Weitergabe an Dritte.
+          </div>
+          
+          <button class="btn btn-green btn-cta-submit" type="submit">Bewerbung absenden</button>
+        </form>
+      </div>
+      
+      <!-- Secondary View: Success Screen -->
+      <div class="modal-success-panel" id="successPanel" style="display: none;">
+        <div class="success-icon-badge">✓</div>
+        <h3>Bewerbung erfolgreich eingegangen!</h3>
+        <p class="success-msg">
+          Vielen Dank, <strong id="successName">Spieler</strong>! Deine Bewerbungsdaten für die BetOnU Beta-Testphase wurden erfasst. Wir haben eine Bestätigungs-E-Mail an <strong id="successEmail">deine E-Mail</strong> gesendet.
+        </p>
+        <div class="success-next-steps">
+          <h4>Deine nächsten Schritte:</h4>
+          <ol>
+            <li><strong>Sichte dein Videomaterial:</strong> College-Trainer wollen Highlights sehen. Fange jetzt schon an, Spielszenen zu schneiden.</li>
+            <li><strong>Prüfe deine Schulnoten:</strong> Dein Notendurchschnitt (GPA) entscheidet über deine akademischen Stipendien.</li>
+            <li><strong>Bleib bereit:</strong> Wir melden uns in den nächsten Tagen mit deinem Auswertungs-Feedback bei dir!</li>
+          </ol>
+        </div>
+        <button class="btn btn-primary" id="successCloseBtn" type="button">Fenster schließen</button>
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

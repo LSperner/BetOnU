@@ -97,13 +97,12 @@ Cons:
 # Recommended MVP Direction
 
 ## Initial Version
-- Circle for community + content
-- External tracker system for recruiting workflow
+- **Skool** for community discussion + learning module classroom (MVP), migrating to **Circle** once validated and budget allows.
+- **Notion** templates shared with players for personal outreach and coach tracking databases.
 
 Potential Setup:
-- embedded Airtable
-- shared templates
-- structured recruiting dashboard
+- Shared Notion templates embedded/linked in Skool/Circle.
+- Structured recruiting tracker dashboard inside Notion.
 
 ---
 

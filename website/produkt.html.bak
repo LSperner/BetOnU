@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produkt &amp; Preise | BetOnU DIY Recruiting</title>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <div class="header-wrapper" id="headerWrapper">
+    <header class="site-header" id="siteHeader">
+      <a class="brand-mark" href="index.html" aria-label="BetOnU Startseite">
+        <span class="brand-dot"></span>
+        <span>BetOnU</span>
+      </a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="produkt.html">Produkt &amp; Preise</a>
+        <a class="nav-link" href="wie-es-funktioniert.html">Methode</a>
+        <a class="nav-link" href="fuer-eltern.html">Für Eltern</a>
+        <a class="nav-link" href="erfahrungen.html">Erfahrungen</a>
+        <a class="nav-link" href="ressourcen.html">Ressourcen</a>
+        <a class="nav-link" href="about.html">Über uns</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <button class="btn btn-primary btn-cta-open" id="navCtaBtn" type="button">Beta freischalten</button>
+        <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menü öffnen" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="top" style="padding-top: 160px; padding-bottom: 80px; text-align: center;">
+    <div class="container">
+      <span class="eyebrow">Das DIY System</span>
+      <h1 class="section-title" style="margin: 0 auto 24px auto;">Volle Kontrolle über dein US-College-Recruiting</h1>
+      <p class="section-subtitle" style="margin: 0 auto 40px auto;">
+        Wir nehmen keine Agenturprovisionen und machen keine leeren Versprechungen. Wir geben dir die Werkzeuge, Vorlagen und das Experten-Feedback, um deinen Weg selbst zu gehen.
+      </p>
+      <div style="display: flex; gap: 16px; justify-content: center;">
+        <a class="btn btn-primary" href="#pricing">Preise ansehen</a>
+        <a class="btn btn-outline" href="#comparison">Agentur vs. DIY</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE DIY VALUE PROPOSITION -->
+  <section style="background-color: var(--surface-soft); padding: 80px 0;">
+    <div class="container">
+      <h2 style="font-size: 32px; text-align: center; margin-bottom: 48px;">Was du mit BetOnU erhältst</h2>
+      <div class="features-grid" style="grid-template-columns: repeat(3, 1fr); gap: 32px;">
+        
+        <div class="glass-panel" style="padding: 30px;">
+          <div class="feature-icon" style="font-size: 32px; margin-bottom: 16px;">📚</div>
+          <h3 style="font-size: 20px; margin-bottom: 12px;">Das 5-Phasen-Lernsystem</h3>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+            Über 30 extrem detaillierte Video-Lektionen und Checklisten. Von der GPA-Berechnung über Highlight-Video-Schnittregeln bis hin zur Visa-Vorbereitung.
+          </p>
+        </div>
+
+        <div class="glass-panel" style="padding: 30px;">
+          <div class="feature-icon" style="font-size: 32px; margin-bottom: 16px;">📊</div>
+          <h3 style="font-size: 20px; margin-bottom: 12px;">Der Notion Outreach-Tracker</h3>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+            Deine persönliche CRM-Datenbank. Verwalte Trainer-Kontakte, tracke E-Mails, erfasse Rückmeldungen und verhandele Angebote strukturiert an einem Ort.
+          </p>
+        </div>
+
+        <div class="glass-panel" style="padding: 30px;">
+          <div class="feature-icon" style="font-size: 32px; margin-bottom: 16px;">💬</div>
+          <h3 style="font-size: 20px; margin-bottom: 12px;">Skool-Community &amp; Support</h3>
+          <p style="font-size: 14px; color: var(--muted); line-height: 1.6;">
+            Tausche dich täglich mit anderen Spielern aus, stelle Fragen und erhalte direktes Feedback von erfahrenen Coaches, die den Prozess in- und auswendig kennen.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE COMPARISON WIDGET -->
+  <section id="comparison" style="padding: 80px 0;">
+    <div class="container" style="max-width: 900px; text-align: center;">
+      <span class="eyebrow">Gegenüberstellung</span>
+      <h2 style="font-size: 36px; margin-bottom: 16px;">Der ehrliche Vergleich</h2>
+      <p style="color: var(--muted); max-width: 600px; margin: 0 auto 40px auto; font-size: 16px;">
+        Warum traditionelle Recruiting-Agenturen oft viel kosten, aber nicht zwingend bessere Ergebnisse liefern.
+      </p>
+
+      <div class="comparison-toggle-wrapper" style="margin-bottom: 40px;">
+        <div class="comparison-toggle" role="group" aria-label="Recruiting Vergleich">
+          <button class="comp-btn active" id="toggleDiy" type="button">BetOnU DIY-System</button>
+          <button class="comp-btn" id="toggleAgency" type="button">Traditionelle Agentur</button>
+        </div>
+      </div>
+
+      <div class="comparison-card" id="comparisonCard" style="text-align: left;">
+        <div class="comparison-grid">
+          <!-- DIY PANEL (HIGHLIGHTED BY DEFAULT) -->
+          <div class="comp-panel diy" id="diyPanel">
+            <span class="premium-badge">Die moderne Alternative</span>
+            <h3>BetOnU — Das DIY-System</h3>
+            <div class="comp-price">Einmalig ab 199 €</div>
+            <ul class="comp-list">
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Echte Kontrolle über dein Schicksal</div>
+                  <div class="comp-item-desc">Du kontaktierst Coaches direkt. Keine Filter, keine Verzögerungen, direkte Beziehung zu den Entscheidern.</div>
+                </div>
+              </li>
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Professionelles Video-Feedback</div>
+                  <div class="comp-item-desc">Dein Highlight-Video wird von echten Rekrutierungsspezialisten analysiert, um den optimalen ersten Eindruck zu sichern.</div>
+                </div>
+              </li>
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Lebenslange Skills & Netzwerk</div>
+                  <div class="comp-item-desc">Du lernst, wie du dich bewirbst, Verträge verhandelst und dich selbst präsentierst. Fähigkeiten, die dir im Leben helfen.</div>
+                </div>
+              </li>
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Nationale Bandbreite von High D1 bis JUCO</div>
+                  <div class="comp-item-desc">Wir helfen dir, realistische Ziele in der NCAA D1/D2, NAIA oder JUCO zu setzen, ohne dich auf unrealistische D1-Träume zu beschränken.</div>
+                </div>
+              </li>
+            </ul>
+            <button class="btn btn-green btn-cta-open" style="width: 100%;" type="button">Prozess starten</button>
+          </div>
+
+          <!-- TRADITIONAL AGENCY PANEL -->
+          <div class="comp-panel agency" id="agencyPanel">
+            <h3>Vermittlungsagentur</h3>
+            <div class="comp-price">3.000 € — 5.000 €</div>
+            <ul class="comp-list">
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Enorme finanzielle Belastung</div>
+                  <div class="comp-item-desc">Hohe Vorauszahlungen, ohne zu wissen, ob du jemals ein passendes Angebot erhältst.</div>
+                </div>
+              </li>
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Blackbox-Kommunikation</div>
+                  <div class="comp-item-desc">Coaches kontaktieren die Agentur, nicht dich. Du erfährst oft erst spät von Absagen oder verpasst Chancen durch langsame Vermittlung.</div>
+                </div>
+              </li>
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Kein Lerneffekt</div>
+                  <div class="comp-item-desc">Die Arbeit wird für dich erledigt, aber du lernst nicht, wie du in den USA selbstständig kommunizierst und dich durchsetzt.</div>
+                </div>
+              </li>
+              <li class="comp-item">
+                <span class="comp-bullet" aria-hidden="true"></span>
+                <div>
+                  <div class="comp-item-title">Oft leere D1-Versprechen</div>
+                  <div class="comp-item-desc">Agenturen werben oft mit exklusiven D1-Stipendien, obwohl D2, NAIA oder JUCO sportlich und akademisch oft die viel besseren Optionen sind.</div>
+                </div>
+              </li>
+            </ul>
+            <div style="text-align: center; color: var(--muted); font-size: 13px; font-weight: 600; padding: 10px;">Enorme Kosten bei passiver Abhängigkeit</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING CARDS -->
+  <section id="pricing" style="background-color: var(--surface-soft); padding: 80px 0;">
+    <div class="container" style="max-width: 900px; text-align: center;">
+      <span class="eyebrow">Tarife &amp; Preise</span>
+      <h2 style="font-size: 36px; margin-bottom: 16px;">Glasklare Preise. Keine Provisionen.</h2>
+      <p style="color: var(--muted); max-width: 600px; margin: 0 auto 40px auto; font-size: 16px;">
+        Investiere in Bildung und Struktur statt in überteuerte Vermittlungsgebühren. Wähle das Paket, das perfekt zu deinen Zielen passt.
+      </p>
+
+      <div class="pricing-grid" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; text-align: left;">
+        
+        <!-- CARD 1: CORE DIY SYSTEM -->
+        <div class="price-card glass-panel" style="padding: 40px; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <h3 style="font-size: 22px; margin-bottom: 8px;">Core DIY System</h3>
+            <p style="font-size: 13px; color: var(--muted); margin-bottom: 24px;">Der komplette Werkzeugkasten für selbstständige Rekrutierung.</p>
+            <div class="price" style="font-size: 40px; font-weight: 900; color: var(--ink); margin-bottom: 24px;">199 € <span style="font-size: 14px; color: var(--muted); font-weight: 500;">/ Einmalig</span></div>
+            <ul style="list-style: none; padding: 0; margin: 0 0 30px 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px; color: var(--muted);">
+              <li>✓ Zugang zum vollen 5-Phasen-Lernsystem</li>
+              <li>✓ Notion Recruiting Tracker &amp; Vorlagen</li>
+              <li>✓ E-Mail &amp; Social Media Outreach-Vorlagen</li>
+              <li>✓ Zugang zur globalen Skool-Community</li>
+              <li>✓ Lebenslanger Zugriff auf Updates</li>
+            </ul>
+          </div>
+          <button class="btn btn-outline btn-cta-open" type="button" style="width: 100%;">Beta freischalten</button>
+        </div>
+
+        <!-- CARD 2: PREMIUM REVIEW ADD-ON -->
+        <div class="price-card glass-panel premium" style="padding: 48px 40px; display: flex; flex-direction: column; justify-content: space-between; border-color: var(--green); position: relative; overflow: hidden; background: linear-gradient(135deg, #ffffff 0%, var(--green-soft) 100%);">
+          <div class="premium-badge" style="position: absolute; top: 16px; right: -32px; background: var(--green); color: #ffffff; padding: 6px 40px; transform: rotate(45deg); font-size: 11px; font-weight: 700; text-transform: uppercase;">Beliebt</div>
+          <div>
+            <h3 style="font-size: 22px; margin-bottom: 8px; color: var(--green);">Premium Review Plan</h3>
+            <p style="font-size: 13px; color: var(--muted); margin-bottom: 24px;">Das Core DIY System inklusive individuellem Experten-Feedback.</p>
+            <div class="price" style="font-size: 40px; font-weight: 900; color: var(--green); margin-bottom: 24px;">799 € <span style="font-size: 14px; color: var(--muted); font-weight: 500;">/ Einmalig</span></div>
+            <ul style="list-style: none; padding: 0; margin: 0 0 30px 0; display: flex; flex-direction: column; gap: 12px; font-size: 14px; color: var(--ink);">
+              <li>✓ <strong>Alles aus dem Core DIY System</strong></li>
+              <li>✓ <strong>Video-Review:</strong> Professionelle Analyse deines Highlight-Videos</li>
+              <li>✓ <strong>Profil-Review:</strong> Korrektur deines englischen Lebenslaufs</li>
+              <li>✓ <strong>Strategie-Check:</strong> 1-zu-1 Feedback zu deiner Target-Schul-Liste</li>
+              <li>✓ <strong>Premium-Bereich:</strong> Direkter Experten-Support in der Community</li>
+            </ul>
+          </div>
+          <button class="btn btn-green btn-cta-open" type="button" style="width: 100%;">Premium Beta sichern</button>
+        </div>
+
+      </div>
+
+      <div class="recruiting-notice" style="margin-top: 40px; text-align: left; font-size: 13px; color: var(--muted); padding: 20px;">
+        * Alle Preise verstehen sich als Einmalzahlungen. Keine versteckten Gebühren, keine Raten, keine Provisionen auf deine Stipendien. BetOnU ist ein reines Bildungssystem. Wir bieten keine Arbeitsvermittlung, Visa-Garantien oder Stipendien-Garantien an.
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="index.html">
+            <span class="brand-dot"></span>
+            <span>BetOnU</span>
+          </a>
+          <p class="footer-desc">
+            BetOnU ist das führende DIY-Recruiting-Bildungssystem für europäische Fußballer. Wir sind keine Agentur, sondern befähigen dich, deine US-College-Karriere eigenständig und erfolgreich zu starten.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produkt.html">Produkt &amp; Preise</a></li>
+            <li><a href="wie-es-funktioniert.html">Die BetOnU Methode</a></li>
+            <li><a href="fuer-eltern.html">Für Eltern</a></li>
+            <li><a href="erfahrungen.html">Erfahrungen &amp; Berichte</a></li>
+            <li><a href="about.html">Über uns</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Wissen &amp; Ressourcen</h4>
+          <ul class="footer-links">
+            <li><a href="college-soccer-101.html">College Soccer 101</a></li>
+            <li><a href="rekrutierungsprozess.html">Rekrutierungsprozess</a></li>
+            <li><a href="stipendien-und-kosten.html">Stipendien &amp; Kosten</a></li>
+            <li><a href="college-leben.html">College-Leben</a></li>
+            <li><a href="faq.html">Häufige Fragen (FAQ)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BetOnU. Alle Rechte vorbehalten.</p>
+        <p class="footer-desc" style="max-width: 480px; text-align: right; margin-top: 0; font-size: 11px;">
+          Disclaimer: BetOnU ist ein Bildungsdienstleister. Wir garantieren keine College-Zulassung, Visa-Erteilung oder Stipendien-Angebote. Der sportliche und akademische Erfolg hängt vom individuellen Einsatz ab.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- APPLICATION MODAL OVERLAY -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Modal schließen" type="button">&times;</button>
+      
+      <!-- Primary View: The Form -->
+      <div class="modal-form-body" id="modalFormBody">
+        <h3 id="modalTitle">Beta-Zugang sichern</h3>
+        <p class="modal-intro">
+          BetOnU startet in Kürze die exklusive Beta-Testphase für ambitionierte Spieler. Trage dich jetzt ein, um als einer der Ersten Zugriff zu erhalten.
+        </p>
+        <form class="beta-application-form" id="betaForm">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantName">Dein Name *</label>
+              <input id="applicantName" placeholder="Z.B. Lukas Schmidt" required type="text">
+            </div>
+            <div class="form-group">
+              <label for="applicantEmail">E-Mail-Adresse *</label>
+              <input id="applicantEmail" placeholder="Z.B. lukas@soccer.de" required type="email">
+            </div>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantAge">Geburtsjahr *</label>
+              <input id="applicantAge" max="2015" min="2004" placeholder="Z.B. 2008" required type="number">
+            </div>
+            <div class="form-group">
+              <label for="applicantPosition">Hauptposition *</label>
+              <select id="applicantPosition" required>
+                <option disabled selected value="">Wählen...</option>
+                <option value="goalkeeper">Torwart</option>
+                <option value="defender">Abwehrspieler</option>
+                <option value="midfielder">Mittelfeldspieler</option>
+                <option value="winger">Außenspieler</option>
+                <option value="striker">Stürmer</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantClub">Aktueller Verein &amp; Spielklasse *</label>
+            <input id="applicantClub" placeholder="Z.B. FC Köln U17, Westfalenliga" required type="text">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantVideo">Link zum Highlight-Video (optional)</label>
+            <input id="applicantVideo" placeholder="Z.B. YouTube, Vimeo, Veo Link" type="url">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantMotivation">Warum bist du ein perfekter DIY-Kandidat? (optional)</label>
+            <textarea id="applicantMotivation" placeholder="Erzähle uns kurz von deinen US-Zielen..."></textarea>
+          </div>
+          
+          <div class="form-privacy-note">
+            Mit Absenden dieses Formulars stimmst du zu, dass wir deine Daten zur Bearbeitung der Beta-Bewerbung speichern. Keine Weitergabe an Dritte.
+          </div>
+          
+          <button class="btn btn-green btn-cta-submit" type="submit">Bewerbung absenden</button>
+        </form>
+      </div>
+      
+      <!-- Secondary View: Success Screen -->
+      <div class="modal-success-panel" id="successPanel" style="display: none;">
+        <div class="success-icon-badge">✓</div>
+        <h3>Bewerbung erfolgreich eingegangen!</h3>
+        <p class="success-msg">
+          Vielen Dank, <strong id="successName">Spieler</strong>! Deine Bewerbungsdaten für die BetOnU Beta-Testphase wurden erfasst. Wir haben eine Bestätigungs-E-Mail an <strong id="successEmail">deine E-Mail</strong> gesendet.
+        </p>
+        <div class="success-next-steps">
+          <h4>Deine nächsten Schritte:</h4>
+          <ol>
+            <li><strong>Sichte dein Videomaterial:</strong> College-Trainer wollen Highlights sehen. Fange jetzt schon an, Spielszenen zu schneiden.</li>
+            <li><strong>Prüfe deine Schulnoten:</strong> Dein Notendurchschnitt (GPA) entscheidet über deine akademischen Stipendien.</li>
+            <li><strong>Bleib bereit:</strong> Wir melden uns in den nächsten Tagen mit deinem Auswertungs-Feedback bei dir!</li>
+          </ol>
+        </div>
+        <button class="btn btn-primary" id="successCloseBtn" type="button">Fenster schließen</button>
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

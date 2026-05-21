@@ -57,27 +57,16 @@ The product should be marketed as guidance plus execution support, not as a magi
 ---
 
 ## Audience
-Launch audience:
+Launch Audience:
 
-- German-speaking and nearby European soccer players
-- roughly ages 16-22
-- players pursuing US college soccer opportunities
-- realistic D2, NAIA, JUCO, or lower D1 prospects
-- players willing to build their profile, improve their video, contact coaches, follow up, and track outreach themselves
-- families who want a serious lower-cost alternative to expensive recruiting agencies
+- **German-Speaking (DACH) Players**: Motivation, language, and messaging are targeted strictly at soccer players in Germany, Austria, and Switzerland (roughly ages 16-22).
+- **Realistic Prospects**: Focused on D2, NAIA, JUCO, or lower D1 prospects who have solid German club records (e.g. Landesliga, Verbandsliga, Oberliga, Regionalliga) but are not elite guaranteed D1 candidates.
+- **Motivated Builders**: Players willing to put in the work to build their own profile, edit highlight videos, contact coaches, send follow-ups, and track outreach themselves.
+- **Cost-Conscious Families**: Parents and players seeking a serious, structured, professional, and affordable DIY operating system instead of paying €3,000–€5,000 to German soccer recruiting agencies.
 
-Primary audience:
+Secondary Audience:
 
-- international soccer players
-- especially German and European players at the beginning
-- players aged roughly 16–22
-- players who are motivated but not necessarily elite D1 prospects
-- players who are realistic fits for D2, NAIA, JUCO, or lower D1
-- families who want a cheaper alternative to agencies
-
-Secondary audience:
-
-- parents who care about cost, trust, education, and safety
+- **DACH Parents**: Highly risk-averse German-speaking parents who care deeply about academic eligibility (translating Abitur/Fachabitur), safety, transparent costs, and realistic expectation-setting rather than agency sales hype.
 
 ---
 

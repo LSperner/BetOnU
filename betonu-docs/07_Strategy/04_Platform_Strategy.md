@@ -105,17 +105,14 @@ The early platform should be good enough to deliver the transformation.
 ---
 
 ## Best Early Direction
-A strong early setup could be:
+The validated, budget-optimal early launch setup:
 
-- Framer landing page
-- Stripe checkout
-- Circle or Skool for community/content
-- Notion or embedded resources for templates
-- GoHighLevel later for automation if needed
-
-Alternative:
-
-- GoHighLevel as main backend if automation and gated progression become central
+- **Framer**: High-converting public landing page and sales funnels.
+- **Stripe**: Payment processing (integrated directly with Framer/GHL).
+- **Skool (MVP)**: Community discussions, gamification, and classroom hosting of the 5 recruiting phases.
+- **Notion**: Shareable templates for the player profile builder and the coach outreach tracker database.
+- **GoHighLevel (GHL)**: Back-end CRM, marketing lead capture, visual workflows, and email automation (automated inactivity alerts and progress check-ins).
+- **Circle**: Designated future migration target once early user validation is complete and budget permits.
 
 ---
 

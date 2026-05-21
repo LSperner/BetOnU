@@ -55,7 +55,7 @@ Examples:
 
 ## Community Support
 Potential:
-- Circle question space
+- Skool (MVP) or Circle (migration) Q&A discussion space
 - community discussions
 - FAQ section
 

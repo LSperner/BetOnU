@@ -18,8 +18,10 @@ The main goal is to keep the platform strategy practical and aligned with the cu
 - Output and implementation files should live outside betonu-docs.
 - Framer can be used for the public website or landing page.
 - Stripe can be used for payments.
-- Circle, Skool, or GoHighLevel can be considered depending on the needed level of community, branding, automation, and gating.
-- Notion can be useful for trackers, templates, and internal systems, but should not automatically be treated as the final customer platform.
+- **Confirmed MVP Platform**: The MVP will launch on **Skool** to minimize upfront software costs while providing a gamified community, standard course player, and discussion categories.
+- **Circle Migration Roadmap**: A migration to **Circle** is planned once the product is validated and budget permits, to leverage Circle's superior brand isolation, custom spaces, and structured gating.
+- **GoHighLevel (GHL)**: Relegated strictly to back-end marketing funnels, landing pages, CRM pipeline management, and initial email automation.
+- Notion is the primary tool for custom templates and player outreach trackers, shared directly with members as templates rather than fully integrated software.
 
 ---
 

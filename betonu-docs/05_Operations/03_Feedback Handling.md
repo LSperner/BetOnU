@@ -68,8 +68,8 @@ Review:
 User submits feedback request.
 
 Potential methods:
-- Circle post
-- form submission
+- Skool community post (MVP) or Circle post (migration)
+- GoHighLevel form submission
 - Airtable form
 - private thread
 
