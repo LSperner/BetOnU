@@ -1,0 +1,7 @@
+# macOS
+.DS_Store
+
+# AI tooling / skills manager artifacts (not project content)
+.agents/
+.claude/
+skills-lock.json
