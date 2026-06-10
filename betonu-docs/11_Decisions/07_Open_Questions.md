@@ -9,23 +9,18 @@ Track active debates and product assumptions during the launch sprint, ensuring 
 
 ## Core Elements
 
-### 1. Offer Structure & Product Tiers
-- **The Question**: What exact deliverables are included in the Core vs. Premium Tiers at launch?
-- **Active Assumption**: 
-  - **Core Tier**: Complete DIY recruiting system, including course phases, coach outreach templates, Notion tracker, and Skool community space.
-  - **Premium Tier**: All Core features + individual feedback reviews of the player's profile, highlight video, target school list, and initial coach emails.
-- **Implication**: If feedback reviews are heavily requested, the founder’s operational capacity becomes the bottleneck. Capping Premium enrollment or defining strict review response SLAs (e.g., 72 hours) is mandatory.
-
-### 2. Pricing & Monetization Model
-- **The Question**: What is the exact launch price for the Core and Premium Tiers? Should we offer a one-time payment or a subscription?
-- **Active Assumption**: A one-time payment is preferred over subscription to maximize parent trust and avoid "churn fatigue." 
-  - *Target Core price*: €99–€199 one-time.
-  - *Target Premium price*: €299–€499 one-time (includes capped feedback reviews).
-- **Implication**: Lower recurring revenue in the short term, but much higher upfront conversions and cash flow to validate the system.
+_No open offer/pricing questions remain for launch. Offer structure, tiers, pricing, payment plan, and guarantee were confirmed June 2026 — see Resolved Decisions below._
 
 ---
 
 ## Recently Resolved Decisions
+
+### 0. Offer, Pricing, Payment Plan & Guarantee (Resolved June 2026)
+- **Confirmed Decision**:
+  - **Core: €199 one-time** — complete DIY recruiting system (course phases, templates, Notion tracker, Skool community).
+  - **Premium: €799 one-time, or 4 × €199** — Core + personal feedback on profile, highlight video, target school list, and first coach emails (72h SLA), capped at **20 spots per cohort**.
+  - **Premium 12-month results guarantee**: full refund if no US university offer within 12 months AND the player documents the full required effort (all phases completed, 50+ coaches contacted with follow-ups, feedback submitted + implemented, no 30-day inactivity gaps). Effort-based, not unconditional.
+- **Documentation**: Fully detailed in [08_Offer_and_Pricing_FINAL.md](08_Offer_and_Pricing_FINAL.md); summarized in [04_Pricing Decisions.md](04_Pricing%20Decisions.md).
 
 ### 1. MVP Platform Selection (Resolved May 2026)
 - **Confirmed Decision**: We will launch the MVP using **Skool** due to early budget constraints, with a planned migration to **Circle** once the product and sales funnel are validated. GoHighLevel (GHL) will handle back-end CRM, landing pages, and email automation.

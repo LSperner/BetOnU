@@ -108,7 +108,7 @@ Für hochmotivierte Spieler und Familien, die den Prozess eigenständig durchzie
 ## Plan 2: Premium Review-System
 
 ### Preis
-**499 €** *(Einmalige Zahlung – Unser Bestseller für maximale Sicherheit)*
+**799 €** *(Einmalige Zahlung – Unser Bestseller für maximale Sicherheit)*
 
 ### Für wen?
 Für Spieler, die zwar die Kontaktaufnahme selbst in die Hand nehmen, aber bei ihren Kernmaterialien (Highlight-Video, Profil, E-Mails) auf die fachliche Absicherung durch Experten nicht verzichten wollen.

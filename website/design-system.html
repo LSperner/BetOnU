@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BetOnU - Brand & Design System Showcase</title>
+  
+  <!-- CSS reference to current stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <style>
+    /* Showcase specific layout adjustments */
+    .showcase-wrapper {
+      padding: 140px 0 100px;
+      transition: background var(--ease-slow), color var(--ease-slow);
+    }
+    
+    .showcase-control {
+      position: fixed;
+      top: 100px;
+      right: 24px;
+      z-index: 1000;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 6px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      gap: 4px;
+    }
+    
+    .showcase-toggle-btn {
+      background: transparent;
+      border: none;
+      padding: 8px 16px;
+      font-family: 'Sora', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      border-radius: 99px;
+      cursor: pointer;
+      color: var(--muted);
+      transition: all var(--ease);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    
+    .showcase-toggle-btn.active {
+      background: var(--navy-950);
+      color: var(--surface);
+      box-shadow: var(--shadow-sm);
+    }
+    
+    /* Dark Theme Stylesheet Overrides for Showcase Page */
+    .theme-dark-sports {
+      --bg: #0B1220;
+      --surface: #111B30;
+      --ink: #FFFFFF;
+      --muted: #9CA3AF;
+      --border: rgba(255, 255, 255, 0.08);
+      background-color: #0B1220;
+    }
+    
+    .theme-dark-sports h1, 
+    .theme-dark-sports h2, 
+    .theme-dark-sports h3, 
+    .theme-dark-sports h4,
+    .theme-dark-sports p,
+    .theme-dark-sports li,
+    .theme-dark-sports td {
+      color: #FFFFFF !important;
+    }
+    
+    .theme-dark-sports .site-header {
+      background: rgba(17, 27, 48, 0.85);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    
+    .theme-dark-sports .glass-panel {
+      background: rgba(17, 27, 48, 0.7);
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    
+    .theme-dark-sports .showcase-toggle-btn.active {
+      background: var(--gold-650);
+      color: #0B1220;
+    }
+    
+    .theme-dark-sports .db-body {
+      background: #0E172B;
+    }
+    
+    .theme-dark-sports .db-row {
+      background: #15223F;
+    }
+    
+    .theme-dark-sports .monogram-badge {
+      background: #15223F;
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+    
+    .theme-dark-sports .leaf-pill {
+      background: #15223F;
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+    
+    .theme-dark-sports .db-widget {
+      background: #111B30;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    
+    .theme-dark-sports .db-list-panel,
+    .theme-dark-sports .db-map-panel {
+      background: #111B30;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    
+    .theme-dark-sports .db-map-graphic {
+      background: #15223F;
+      border-color: rgba(255, 255, 255, 0.08);
+    }
+    
+    /* Segment headers */
+    .showcase-section-title {
+      font-size: 14px;
+      font-family: 'Sora', sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: var(--gold-650) !important;
+      margin-bottom: 24px;
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 8px;
+    }
+    
+    .color-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+    
+    .color-card {
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      background: var(--surface);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .color-swatch {
+      height: 100px;
+      border-radius: var(--radius-md);
+      margin-bottom: 12px;
+      border: 1.5px solid var(--border);
+    }
+    
+    .color-name {
+      font-family: 'Sora', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      margin-bottom: 4px;
+    }
+    
+    .color-values {
+      font-family: 'Inter', monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    
+    .grid-2col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      margin-bottom: 48px;
+    }
+    
+    @media (max-width: 768px) {
+      .grid-2col {
+        grid-template-columns: 1fr;
+      }
+    }
+    
+    .demo-box {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      box-shadow: var(--shadow-sm);
+    }
+    
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    
+    /* Playcard mockup styling */
+    .playcard-wrapper {
+      position: relative;
+      perspective: 1000px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 380px;
+    }
+    
+    .playcard {
+      width: 240px;
+      height: 340px;
+      border-radius: 18px;
+      background: #FCFAF7;
+      border: 1.5px solid rgba(11, 18, 32, 0.08);
+      box-shadow: 0 20px 40px rgba(11, 18, 32, 0.15);
+      position: relative;
+      transform: rotateY(-10deg) rotateX(15deg);
+      transition: transform var(--ease);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    
+    .playcard:hover {
+      transform: rotateY(0deg) rotateX(5deg) translateY(-8px);
+    }
+    
+    .playcard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .playcard-monogram {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--navy-950);
+      font-style: italic;
+    }
+    
+    .playcard-tag {
+      font-family: 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      border: 1px solid var(--navy-950);
+      padding: 2px 6px;
+      border-radius: 99px;
+    }
+    
+    .playcard-visual {
+      flex: 1;
+      margin: 12px 0;
+      border: 1px dashed rgba(11, 18, 32, 0.1);
+      border-radius: 8px;
+      background: radial-gradient(circle at center, rgba(199, 157, 62, 0.08), transparent 70%), #F4F0EB;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .playcard-avatar {
+      font-size: 64px;
+      opacity: 0.85;
+    }
+    
+    .playcard-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .playcard-title {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 700;
+      font-size: 13px;
+      color: var(--navy-950);
+    }
+    
+    /* Decors */
+    .decor-glow {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: radial-gradient(circle, rgba(199, 157, 62, 0.06) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+  </style>
+</head>
+<body class="theme-light-editorial">
+
+  <!-- Header Navigation Section -->
+  <div class="header-wrapper">
+    <header class="site-header">
+      <a href="#" class="brand-mark">
+        <div class="brand-dot"></div>
+        BetOnU
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#" class="nav-link">System</a>
+        <a href="#" class="nav-link">Über Uns</a>
+        <a href="#" class="nav-link">Erfahrungen</a>
+        <a href="#" class="nav-link">Für Eltern</a>
+      </nav>
+      
+      <div style="display: flex; align-items: center; gap: 16px;">
+        <span class="leaf-pill">Showcase</span>
+        <button class="hamburger-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- Showcase Controls (Theme Switcher) -->
+  <div class="showcase-control">
+    <button class="showcase-toggle-btn active" id="btn-light" onclick="setTheme('light')">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 12m-4 0a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"></path><path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></svg>
+      Light Editorial
+    </button>
+    <button class="showcase-toggle-btn" id="btn-dark" onclick="setTheme('dark')">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path></svg>
+      Dark Sports-Tech
+    </button>
+  </div>
+
+  <!-- Main Body Content -->
+  <main class="showcase-wrapper">
+    <div class="container" style="position: relative;">
+      <div class="decor-glow" style="top:-100px; left:-50px;"></div>
+      
+      <!-- Headline Group (Tim Krasenbrink Mixed Typography Styling) -->
+      <div style="text-align: center; margin-bottom: 80px; position: relative; z-index: 1;">
+        <span class="eyebrow">BetOnU Visual Identity</span>
+        <h1 class="section-title" style="margin: 0 auto 24px; font-size: clamp(38px, 6vw, 64px); max-width: 900px;">
+          Das rekrutierungs-System für <span class="accent-serif">dein College-Abenteuer</span>
+        </h1>
+        <p class="section-subtitle" style="margin: 0 auto; max-width: 680px;">
+          Kombiniere die unaufhaltsame Disziplin moderner Sportmarken mit der intellektuellen Eleganz einer hochwertigen, parent-safe Ausbildungs-Akademie.
+        </p>
+      </div>
+
+      <!-- Colors Section -->
+      <h2 class="showcase-section-title">01. Farbtokens & Kontraste</h2>
+      <div class="color-grid">
+        <!-- Warm Cream BG -->
+        <div class="color-card">
+          <div class="color-swatch" style="background: #F6F3EF;"></div>
+          <div class="color-name">Warm Cream (BG)</div>
+          <div class="color-values">#F6F3EF<br>var(--bg)</div>
+        </div>
+        <!-- Premium Navy -->
+        <div class="color-card">
+          <div class="color-swatch" style="background: #0B1220;"></div>
+          <div class="color-name">Premium Navy</div>
+          <div class="color-values">#0B1220<br>var(--navy-950)</div>
+        </div>
+        <!-- Accent Gold -->
+        <div class="color-card">
+          <div class="color-swatch" style="background: #C79D3E;"></div>
+          <div class="color-name">Accent Gold</div>
+          <div class="color-values">#C79D3E<br>var(--gold-650)</div>
+        </div>
+        <!-- Pure White Surface -->
+        <div class="color-card">
+          <div class="color-swatch" style="background: #FFFFFF;"></div>
+          <div class="color-name">Pure White</div>
+          <div class="color-values">#FFFFFF<br>var(--surface)</div>
+        </div>
+      </div>
+
+      <!-- Typography Pairing -->
+      <h2 class="showcase-section-title">02. Sora & Playfair Display Dual-Typografie</h2>
+      <div class="grid-2col">
+        <div class="demo-box">
+          <span class="eyebrow">Visual specimen</span>
+          <h2 style="font-size: clamp(28px, 4vw, 38px); line-height: 1.1; margin-bottom: 20px;">
+            Erstelle ein Highlight-Video, das Trainer <span class="accent-serif">wirklich anklicken.</span>
+          </h2>
+          <p style="color: var(--muted); font-size: 15px; margin-bottom: 24px;">
+            Dein Video entscheidet über den ersten Eindruck. Verwende Sora (ExtraBold) für den kraftvollen Einstieg und Playfair Display (Italic Serif) für strategische Akzente, die Professionalität und Premium-Qualität vermitteln.
+          </p>
+          <div class="monogram-badge"><span>BU</span></div>
+        </div>
+        
+        <div class="demo-box" style="display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <span class="eyebrow" style="color: var(--muted);">CSS Implementierung</span>
+            <div style="background: rgba(11, 18, 32, 0.04); padding: 16px; border-radius: var(--radius-md); font-family: monospace; font-size: 13px; margin-bottom: 16px; border: 1px solid var(--border); overflow-x: auto;">
+              &lt;h2&gt;<br>
+              &nbsp;&nbsp;Erstelle ein Video, das Trainer <br>
+              &nbsp;&nbsp;&lt;span class="accent-serif"&gt;wirklich anklicken.&lt;/span&gt;<br>
+              &lt;/h2&gt;
+            </div>
+          </div>
+          <p style="font-size: 13px; color: var(--gold-650); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;">
+            * Playfair Display Italic wird mit --font-serif geladen
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Button Kinetics -->
+      <h2 class="showcase-section-title">03. Interaktive Button-Kinetik (border-radius: 0px)</h2>
+      <div class="grid-2col">
+        <div class="demo-box">
+          <p style="font-weight: 600; margin-bottom: 20px;">Schwere, athletische Knöpfe mit scharfen Ecken verkörpern Disziplin:</p>
+          <div class="button-group">
+            <a href="#" class="btn btn-primary">Primary Button</a>
+            <a href="#" class="btn btn-secondary">Secondary Gold</a>
+            <a href="#" class="btn btn-outline">Outline Action</a>
+          </div>
+        </div>
+        
+        <div class="demo-box" style="display: flex; flex-direction: column; justify-content: center; gap: 12px;">
+          <p style="font-size: 14px;"><strong style="color: var(--gold-650);">Primary Hover:</strong> Schiebt den Navy-Knopf leicht nach oben (+ translateY) und translatiert das Pfeilsymbol (→) nach rechts.</p>
+          <p style="font-size: 14px;"><strong style="color: var(--gold-650);">Secondary Hover:</strong> Goldener Knopf vollzieht einen flüssigen vertikalen Lift mit intensivem Schattenwurf.</p>
+          <p style="font-size: 14px;"><strong style="color: var(--gold-650);">Outline Hover:</strong> Rahmen wandelt sich zu Premium Navy mit minimaler Opazitätsfülle.</p>
+        </div>
+      </div>
+
+      <!-- Decision Matrix & Custom Bullet Lists (From Reference Screenshots) -->
+      <h2 class="showcase-section-title">04. Playbook Entscheidungskarten & Custom-Bullets</h2>
+      <div class="grid-2col">
+        <!-- Yes Box -->
+        <div class="demo-box" style="border-left: 4px solid var(--gold-650);">
+          <div class="playcard-header" style="margin-bottom: 20px;">
+            <div class="monogram-badge"><span>BU</span></div>
+            <span class="leaf-pill">Für wen geeignet</span>
+          </div>
+          <h3 style="font-size: 20px; margin-bottom: 16px;">Du bist <span class="accent-serif">hier richtig</span>, wenn:</h3>
+          
+          <ul class="editorial-list">
+            <li>
+              <span class="bullet-diamond">✦</span>
+              <div>
+                <strong>Eigeninitiative besitzt:</strong> Du bist bereit, wöchentlich 5–10 Stunden zu investieren.
+              </div>
+            </li>
+            <li>
+              <span class="bullet-diamond">✦</span>
+              <div>
+                <strong>Agenturkosten sparen willst:</strong> Du willst keine 5.000€ an Vermittler bezahlen.
+              </div>
+            </li>
+            <li>
+              <span class="bullet-diamond">✦</span>
+              <div>
+                <strong>D2 / NAIA / JUCO anstrebst:</strong> Du suchst realistische, lukrative sportliche Chancen.
+              </div>
+            </li>
+          </ul>
+        </div>
+        
+        <!-- No Box -->
+        <div class="demo-box" style="opacity: 0.85;">
+          <div class="playcard-header" style="margin-bottom: 20px;">
+            <div class="monogram-badge" style="filter: grayscale(1);"><span>BU</span></div>
+            <span class="leaf-pill" style="color: var(--muted);">ungeeignet</span>
+          </div>
+          <h3 style="font-size: 20px; margin-bottom: 16px; color: var(--muted);">Du <span class="accent-serif" style="color: var(--muted);">verschwendest Zeit</span>, wenn:</h3>
+          
+          <ul class="editorial-list">
+            <li>
+              <span class="bullet-minus">―</span>
+              <div>
+                <strong>Passives Warten bevorzugst:</strong> Du erwartest, dass College-Trainer dich magisch anrufen.
+              </div>
+            </li>
+            <li>
+              <span class="bullet-minus">―</span>
+              <div>
+                <strong>"Get Rich Quick" suchst:</strong> Du suchst Ausreden, anstatt deine Hausaufgaben zu machen.
+              </div>
+            </li>
+            <li>
+              <span class="bullet-minus">―</span>
+              <div>
+                <strong>Keine Rückschläge akzeptierst:</strong> Du gibst auf, wenn die erste E-Mail nicht direkt beantwortet wird.
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Live Interactive Dashboard Widget Mockup -->
+      <h2 class="showcase-section-title">05. Live-Showcase: Premium Dashboard-Widget</h2>
+      <div class="dashboard-preview" style="max-width: 800px; margin: 0 auto 60px;">
+        <div class="db-header">
+          <div class="db-dot"></div>
+          <div class="db-dot"></div>
+          <div class="db-dot"></div>
+          <div class="db-title">BetOnU // Recruiting-Dashboard</div>
+        </div>
+        
+        <div class="db-body">
+          <div class="db-top-widgets">
+            <div class="db-widget">
+              <div class="db-widget-label">Dein Fortschritt</div>
+              <div class="db-widget-val">Phase 02 / <span class="accent-serif" style="font-size: 15px; color: var(--gold-650) !important;">Outreach</span></div>
+            </div>
+            <div class="db-widget">
+              <div class="db-widget-label">Kontaktierte Trainer</div>
+              <div class="db-widget-val">34 / 80</div>
+            </div>
+            <div class="db-widget">
+              <div class="db-widget-label">Antwortquote</div>
+              <div class="db-widget-val">41%</div>
+            </div>
+          </div>
+          
+          <div class="db-main-layout">
+            <div class="db-list-panel">
+              <div class="db-widget-label" style="margin-bottom: 6px;">Nächste Schritte</div>
+              
+              <div class="db-row">
+                <div class="db-row-left">
+                  <div class="db-row-circle"></div>
+                  <div class="db-row-txt">Notion-Tracker anlegen</div>
+                </div>
+                <div class="db-row-pill">Erledigt</div>
+              </div>
+              
+              <div class="db-row" style="border-color: var(--gold-650);">
+                <div class="db-row-left">
+                  <div class="db-row-circle" style="border-color: var(--warning);"><div style="width: 8px; height: 8px; background: var(--warning); border-radius: 2px; margin: 0 auto;"></div></div>
+                  <div class="db-row-txt">Coach-Liste filtern (50)</div>
+                </div>
+                <div class="db-row-pill" style="background: var(--warning-bg); color: var(--warning);">In Arbeit</div>
+              </div>
+              
+              <div class="db-row">
+                <div class="db-row-left">
+                  <div class="db-row-circle" style="border-color: var(--border);">&nbsp;</div>
+                  <div class="db-row-txt">Erste Outreach-Welle</div>
+                </div>
+                <div class="db-row-pill" style="background: var(--info-bg); color: var(--info);">Geplant</div>
+              </div>
+            </div>
+            
+            <div class="db-map-panel">
+              <div class="db-widget-label">Visualisierter Value Stack</div>
+              <div class="db-map-graphic">
+                <div class="accent-serif" style="font-size: 18px; color: var(--gold-650) !important;">D2 & NAIA Roster</div>
+                <div class="db-map-tag">Auswahl aktiv (48 Schulen)</div>
+              </div>
+              <div class="db-footer-text">Generiere dein Exposé im System</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Playbook Template Script and Playcard Mockup -->
+      <h2 class="showcase-section-title">06. Lead-Magnet & Playbook-Struktur</h2>
+      <div class="grid-2col" style="align-items: center;">
+        <div class="demo-box">
+          <div class="playcard-header" style="margin-bottom: 16px;">
+            <span class="leaf-pill">Vorlage: Die Erstnachricht</span>
+          </div>
+          <p style="font-size: 13px; color: var(--muted); margin-bottom: 16px; font-weight: bold;">Kopiere dieses Skript direkt in deine E-Mails an Trainer:</p>
+          
+          <div style="background: var(--bg); border: 1.5px solid var(--border); padding: 24px; border-radius: var(--radius-md); font-family: 'Inter', sans-serif; font-size: 14px; line-height: 1.6;">
+            <strong>Subject:</strong> [Position] from Germany - [Name] - [Graduation Year]<br><br>
+            Dear Coach [LastName],<br><br>
+            I am a competitive center-back from Germany [Dream] and am highly interested in pursuing soccer opportunities at your university.<br><br>
+            I researched your roster needs [Reality] and created a tailored video showcasing my ability to lead defensive transitions. You can view my player profile and highlight clip here: <span class="accent-serif" style="color: var(--gold-650) !important; font-weight: bold;">[Link]</span>.<br><br>
+            Looking forward to hearing from you. [Execution]<br><br>
+            Best regards,<br>
+            [Name]
+          </div>
+        </div>
+        
+        <!-- 3D Card Graphic Visualizer -->
+        <div class="playcard-wrapper">
+          <div class="playcard">
+            <div class="playcard-header">
+              <div class="playcard-monogram">BU</div>
+              <div class="playcard-tag">Player Card</div>
+            </div>
+            
+            <div class="playcard-visual">
+              <div class="playcard-avatar">⚽</div>
+            </div>
+            
+            <div class="playcard-footer">
+              <span class="playcard-title">Tim Krasenbrink</span>
+              <span style="font-size: 10px; font-weight: 700; color: var(--gold-650);">BetOnU System</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    // Theme toggle switcher
+    function setTheme(theme) {
+      const body = document.body;
+      const btnLight = document.getElementById('btn-light');
+      const btnDark = document.getElementById('btn-dark');
+      
+      if (theme === 'dark') {
+        body.className = 'theme-dark-sports';
+        btnDark.classList.add('active');
+        btnLight.classList.remove('active');
+      } else {
+        body.className = 'theme-light-editorial';
+        btnLight.classList.add('active');
+        btnDark.classList.remove('active');
+      }
+    }
+  </script>
+
+</body>
+</html>

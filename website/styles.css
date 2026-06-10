@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sora:wght@400;600;700;800&display=swap');
 
 :root {
   /* Core Colors */
@@ -6,6 +6,9 @@
   --surface: #FFFFFF;     /* Pure White: Karten- und Inhaltsboxen-Hintergrund */
   --navy-950: #0B1220;    /* Premium Deep Navy: Kontrastfarbe (Text, Header, Footer, Hero-Akzente) */
   --gold-650: #C79D3E;    /* Accent Gold: Highlight-Elemente, Icons, Badges, Aktiv-Zustände */
+  
+  /* Brand Serif Accent */
+  --font-serif: 'Playfair Display', Georgia, serif;
   
   /* Neutral Palette */
   --ink: #111111;         /* Primary Body Text */
@@ -117,7 +120,7 @@ section {
   justify-content: center;
   min-height: 48px;
   padding: 0 28px;
-  border-radius: 999px; /* pill-shaped */
+  border-radius: 0px; /* sharp rectangular sports-tech shape */
   font-family: 'Sora', sans-serif;
   font-weight: 600;
   font-size: 14px;
@@ -200,7 +203,7 @@ section {
   align-items: center;
   gap: 6px;
   padding: 4px 10px;
-  border-radius: 999px;
+  border-radius: var(--radius-sm); /* modernized sharp sports-tech status chip */
   font-family: 'Inter', sans-serif;
   font-size: 12px;
   font-weight: 600;
@@ -1702,7 +1705,7 @@ section {
 
 .modal-close:hover {
   background: var(--success-bg);
-  border-color: rgba(22, 163, 74, 0.2);
+  border-color: rgba(199, 157, 62, 0.2);
   color: var(--success);
 }
 
@@ -1787,7 +1790,7 @@ textarea.form-control {
   font-size: 28px;
   font-weight: 800;
   margin-bottom: 24px;
-  box-shadow: 0 0 0 12px rgba(22, 163, 74, 0.08);
+  box-shadow: 0 0 0 12px rgba(199, 157, 62, 0.08);
 }
 
 .success-panel h4 {
@@ -2286,7 +2289,7 @@ tr:hover td {
 .status-green-glow {
   background-color: var(--success);
   color: #ffffff;
-  box-shadow: 0 0 12px rgba(22, 163, 74, 0.4);
+  box-shadow: 0 0 12px rgba(199, 157, 62, 0.4);
 }
 
 .status-yellow {
@@ -2512,7 +2515,7 @@ tr:hover td {
 
 .advice-box {
     background-color: var(--success-bg);
-    border: 1px dashed rgba(22, 163, 74, 0.3);
+    border: 1px dashed rgba(199, 157, 62, 0.3);
     border-radius: var(--radius-md);
     padding: 20px;
     display: flex;
@@ -2522,7 +2525,7 @@ tr:hover td {
 }
 
 .advice-icon-wrapper {
-    background-color: rgba(22, 163, 74, 0.15);
+    background-color: rgba(199, 157, 62, 0.15);
     border-radius: 50%;
     width: 38px;
     height: 38px;
@@ -2768,6 +2771,146 @@ body {
   background: var(--muted);
 }
 
+.price-value-anchor {
+  color: var(--gold-650);
+  font-weight: 700;
+  font-size: 0.85em; /* slightly smaller text size */
+  margin-left: 6px;
+  white-space: nowrap;
+  display: inline-block;
+}
+
+.scarcity-tracker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold-650);
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  font-family: 'Sora', sans-serif;
+  font-size: 14px;
+  color: var(--navy-950);
+  margin: 16px 0;
+  font-weight: 600;
+}
+
+.scarcity-tracker .scarcity-count {
+  font-weight: 800;
+  color: var(--navy-950);
+  background: rgba(199, 157, 62, 0.12);
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.05em;
+}
+
+.scarcity-tracker .scarcity-label {
+  color: var(--muted);
+}
+
+.original-value-cross {
+  text-decoration: line-through;
+  color: var(--muted);
+  font-size: 0.85em;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-right: 8px;
+  display: inline-block;
+}
+
+.bonus-pill {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(199, 157, 62, 0.08);
+  color: var(--gold-650);
+  border: 1px solid rgba(199, 157, 62, 0.2);
+  font-family: 'Sora', sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 8px;
+  width: fit-content;
+}
+
+.capacity-tracker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--gold-650);
+  background: var(--success-bg);
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  margin-top: 12px;
+  border: 1px dashed rgba(199, 157, 62, 0.3);
+}
+
+.capacity-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--gold-650);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(199, 157, 62, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 6px rgba(199, 157, 62, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(199, 157, 62, 0);
+  }
+}
+
+.guarantee-box {
+  border: 1px solid var(--gold-650);
+  background: rgba(11, 18, 32, 0.03); /* light navy-translucent background */
+  padding: 24px;
+  border-radius: var(--radius-lg);
+  margin: 24px 0;
+  box-shadow: var(--shadow-sm);
+  text-align: left;
+}
+
+.guarantee-box .guarantee-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: 'Sora', sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--navy-950);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.guarantee-box .guarantee-text {
+  font-size: 13px;
+  color: var(--navy-950);
+  font-weight: 600; /* bold copy */
+  line-height: 1.6;
+}
+
+.guarantee-box .guarantee-disclaimer {
+  font-size: 11px;
+  font-style: italic;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
 /* Status Chips styling */
 .status-chip {
   display: inline-flex;
@@ -2778,7 +2921,7 @@ body {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   padding: 4px 10px;
-  border-radius: 99px;
+  border-radius: var(--radius-sm); /* modernized sharp sports-tech status chip */
 }
 
 .status-chip.success {
@@ -3107,4 +3250,167 @@ body {
     border-left: none;
     border-top: 2px solid var(--gold-650);
   }
+  .pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 10px 0;
+  }
+  .price-card {
+    padding: 30px 24px;
+  }
+  .price-feat-item {
+    align-items: flex-start;
+  }
+  .price-feat-dot {
+    margin-top: 6px;
+  }
 }
+
+@media (max-width: 360px) {
+  .price-card {
+    padding: 24px 16px;
+  }
+  .price-num {
+    font-size: 44px;
+  }
+  .price-features-title {
+    margin-bottom: 12px;
+    padding-top: 16px;
+  }
+  .price-features-list {
+    gap: 10px;
+  }
+  .price-feat-item {
+    font-size: 13px;
+  }
+}
+
+/* =====================================================================
+   BetOnU Brand Editorial & Design System Extensions
+   ===================================================================== */
+.accent-serif {
+  font-family: var(--font-serif) !important;
+  font-style: italic !important;
+  font-weight: 600 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.text-accent-serif em,
+.text-accent-serif i,
+.text-accent-serif span.serif {
+  font-family: var(--font-serif) !important;
+  font-style: italic !important;
+  font-weight: 500 !important;
+}
+
+/* Leaf Capsule Badge (Tim Krasenbrink Inspired) */
+.leaf-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 16px;
+  border-radius: 99px;
+  border: 1px solid var(--border);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--gold-650);
+  background: var(--surface);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--ease);
+}
+
+.leaf-pill:hover {
+  border-color: var(--gold-650);
+  transform: translateY(-1px);
+}
+
+.leaf-pill::before {
+  content: "⪧"; /* Beautiful double bracket/leaf aesthetic symbol */
+  font-family: system-ui, sans-serif;
+  margin-right: 4px;
+}
+
+.leaf-pill::after {
+  content: "⪦";
+  font-family: system-ui, sans-serif;
+  margin-left: 4px;
+}
+
+/* Customized Editorial List Items */
+.editorial-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.editorial-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.editorial-list li .bullet-diamond {
+  color: var(--gold-650);
+  font-size: 14px;
+  margin-top: 2px;
+  display: inline-flex;
+}
+
+.editorial-list li .bullet-minus {
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 1px;
+  display: inline-flex;
+}
+
+/* Monogram Double Circle Logo Symbol */
+.monogram-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  transition: all var(--ease);
+}
+
+.monogram-badge:hover {
+  border-color: var(--gold-650);
+  transform: scale(1.05);
+}
+
+.monogram-badge::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  border-radius: 50%;
+  border: 1px dashed var(--gold-650);
+  opacity: 0.7;
+}
+
+.monogram-badge span {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--navy-950);
+  z-index: 2;
+}
+

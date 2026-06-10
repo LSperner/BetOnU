@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Die Methode: Wie es funktioniert | BetOnU DIY Recruiting</title>
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- FIXED NAVIGATION HEADER -->
+  <div class="header-wrapper" id="headerWrapper">
+    <header class="site-header" id="siteHeader">
+      <a class="brand-mark" href="index.html" aria-label="BetOnU Startseite"><img src="assets/logo-full.png" alt="BetOnU Logo" class="betonu-logo" /></a>
+      <nav class="nav-links" aria-label="Hauptnavigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="produkt.html">Produkt &amp; Preise</a>
+        <a class="nav-link" href="wie-es-funktioniert.html">Methode</a>
+        <a class="nav-link" href="fuer-eltern.html">Für Eltern</a>
+        <a class="nav-link" href="erfahrungen.html">Erfahrungen</a>
+        <a class="nav-link" href="ressourcen.html">Ressourcen</a>
+        <a class="nav-link" href="about.html">Über uns</a>
+      </nav>
+      <div style="display: flex; align-items: center; gap: 12px;">
+        <button class="btn btn-primary btn-cta-open" id="navCtaBtn" type="button">Beta freischalten</button>
+        <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menü öffnen" type="button">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero hero-modernized" id="top" style="padding-top: 160px; padding-bottom: 80px; text-align: center;">
+    <div class="container">
+      <span class="eyebrow">Die BetOnU Methode</span>
+      <h1 class="section-title" style="margin: 0 auto 24px auto;">Dein Schritt-für-Schritt-Fahrplan in die USA</h1>
+      <p class="section-subtitle" style="margin: 0 auto 40px auto;">
+        Unser System basiert auf Struktur, Disziplin und Eigeninitiative. Kein Zufall, kein Hype. Nur ein glasklarer, praxiserprobter Fahrplan in 5 Phasen.
+      </p>
+    </div>
+  </section>
+
+  <!-- THE 5 PHASES PIPELINE (INTERACTIVE GRID) -->
+  <section style="background-color: var(--surface-soft); padding: 80px 0;">
+    <div class="container" style="max-width: 900px;">
+      <div style="text-align: center; display: flex; flex-direction: column; align-items: center; margin-bottom: 40px;">
+        <span class="eyebrow">Interaktiver Fahrplan</span>
+        <h2 style="font-size: 32px; margin-bottom: 12px;">Erforsche die 5 Phasen deiner Recruiting-Pipeline</h2>
+        <p style="color: var(--muted); font-size: 15px; max-width: 600px; margin: 0 auto; line-height: 1.6;">
+          Klicke durch die Phasen, um den genauen Ablauf, wichtige Meilensteine, deine persönlichen Aufgaben und erforderlichen Dokumente zu verstehen.
+        </p>
+      </div>
+
+      <!-- Phase Slider (Horizontal Range Timeline) -->
+      <div class="glass-panel" style="padding: 30px; margin-bottom: 32px; position: relative;">
+        <div style="position: relative; margin: 20px auto; max-width: 750px; height: 50px;">
+          <!-- Slider Background Track Line -->
+          <div style="position: absolute; top: 50%; left: 30px; right: 30px; height: 6px; background: var(--line-strong); transform: translateY(-50%); z-index: 1; border-radius: 99px;"></div>
+          <!-- Active Progress Line -->
+          <div id="phaseSliderProgress" style="position: absolute; top: 50%; left: 30px; width: 0%; height: 6px; background: var(--green); transform: translateY(-50%); z-index: 2; border-radius: 99px; transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);"></div>
+          
+          <!-- Visual Nodes / Milestones -->
+          <div style="display: flex; justify-content: space-between; position: absolute; top: 50%; left: 10px; right: 10px; transform: translateY(-50%); z-index: 3; pointer-events: none; width: calc(100% - 20px);">
+            <div class="phase-node active" data-node="1" style="width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 3px solid var(--green); display: flex; align-items: center; justify-content: center; font-family: 'Sora'; font-weight: 800; font-size: 15px; color: var(--green); box-shadow: var(--shadow-md); transform: scale(1.15); transition: all 0.3s ease;">1</div>
+            <div class="phase-node" data-node="2" style="width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 3px solid var(--line-strong); display: flex; align-items: center; justify-content: center; font-family: 'Sora'; font-weight: 800; font-size: 15px; color: var(--muted); box-shadow: var(--shadow-md); transition: all 0.3s ease;">2</div>
+            <div class="phase-node" data-node="3" style="width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 3px solid var(--line-strong); display: flex; align-items: center; justify-content: center; font-family: 'Sora'; font-weight: 800; font-size: 15px; color: var(--muted); box-shadow: var(--shadow-md); transition: all 0.3s ease;">3</div>
+            <div class="phase-node" data-node="4" style="width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 3px solid var(--line-strong); display: flex; align-items: center; justify-content: center; font-family: 'Sora'; font-weight: 800; font-size: 15px; color: var(--muted); box-shadow: var(--shadow-md); transition: all 0.3s ease;">4</div>
+            <div class="phase-node" data-node="5" style="width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 3px solid var(--line-strong); display: flex; align-items: center; justify-content: center; font-family: 'Sora'; font-weight: 800; font-size: 15px; color: var(--muted); box-shadow: var(--shadow-md); transition: all 0.3s ease;">5</div>
+          </div>
+          
+          <!-- Hidden Native Range Input overlayed for effortless sliding -->
+          <input type="range" id="phaseRangeInput" min="1" max="5" value="1" step="1" 
+                 style="position: absolute; top: 0; left: 10px; width: calc(100% - 20px); height: 100%; opacity: 0; z-index: 4; cursor: pointer; margin: 0;">
+        </div>
+        <div style="display: flex; justify-content: space-between; max-width: 750px; margin: 0 auto; padding: 0 10px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); pointer-events: none;">
+          <span style="font-weight: 600;">Start</span>
+          <span style="font-weight: 600;">Ziel</span>
+        </div>
+      </div>
+
+      <!-- Phase Selector Tabs -->
+      <div class="phases-tabs-container" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 32px; border-bottom: 1px solid var(--line); padding-bottom: 16px; overflow-x: auto; gap: 12px; width: 100%;">
+        <button class="phase-tab-btn active" data-phase="1" style="flex: 1; border: none; background: none; padding: 12px; font-weight: 700; color: var(--green); border-bottom: 3px solid var(--green); cursor: pointer; text-align: center; min-width: 120px; transition: all 0.2s ease;">
+          <div style="font-size: 12px; opacity: 0.6; margin-bottom: 4px;">Phase 1</div>
+          <div style="font-size: 14px;">Das Fundament</div>
+        </button>
+        <button class="phase-tab-btn" data-phase="2" style="flex: 1; border: none; background: none; padding: 12px; font-weight: 600; color: var(--muted); cursor: pointer; text-align: center; min-width: 120px; transition: all 0.2s ease;">
+          <div style="font-size: 12px; opacity: 0.6; margin-bottom: 4px;">Phase 2</div>
+          <div style="font-size: 14px;">Highlight-Video</div>
+        </button>
+        <button class="phase-tab-btn" data-phase="3" style="flex: 1; border: none; background: none; padding: 12px; font-weight: 600; color: var(--muted); cursor: pointer; text-align: center; min-width: 120px; transition: all 0.2s ease;">
+          <div style="font-size: 12px; opacity: 0.6; margin-bottom: 4px;">Phase 3</div>
+          <div style="font-size: 14px;">Outreach & Follow</div>
+        </button>
+        <button class="phase-tab-btn" data-phase="4" style="flex: 1; border: none; background: none; padding: 12px; font-weight: 600; color: var(--muted); cursor: pointer; text-align: center; min-width: 120px; transition: all 0.2s ease;">
+          <div style="font-size: 12px; opacity: 0.6; margin-bottom: 4px;">Phase 4</div>
+          <div style="font-size: 14px;">Gespräche & Deals</div>
+        </button>
+        <button class="phase-tab-btn" data-phase="5" style="flex: 1; border: none; background: none; padding: 12px; font-weight: 600; color: var(--muted); cursor: pointer; text-align: center; min-width: 120px; transition: all 0.2s ease;">
+          <div style="font-size: 12px; opacity: 0.6; margin-bottom: 4px;">Phase 5</div>
+          <div style="font-size: 14px;">Visum & Abreise</div>
+        </button>
+      </div>
+
+      <!-- Phase Content Canvas -->
+      <div class="glass-panel" id="phaseCanvas" style="padding: 40px; min-height: 380px; display: flex; flex-direction: column; justify-content: space-between; transition: all 0.3s ease;">
+        <!-- Dynamically injected content via script.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- THE WEEKLY ROUTINE SECTION -->
+  <section style="padding: 80px 0;">
+    <div class="container" style="max-width: 900px; text-align: center;">
+      <span class="eyebrow">Wöchentlicher Ablauf</span>
+      <h2 style="font-size: 36px; margin-bottom: 16px;">Deine Rekrutierungs-Routine</h2>
+      <p style="color: var(--muted); max-width: 600px; margin: 0 auto 48px auto; font-size: 16px;">
+        Erfolgreiche Rekrutierung basiert auf Kontinuität. Mit diesem wöchentlichen Ablaufplan investierst du ca. 3–4 Stunden pro Woche und bist 90% der Mitbewerber einen Schritt voraus.
+      </p>
+
+      <div class="glass-panel" style="padding: 0; overflow: hidden; border-radius: var(--radius-lg); text-align: left;">
+        <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
+          <thead>
+            <tr style="background-color: var(--surface-soft); border-bottom: 1px solid var(--line); font-weight: 700; color: var(--ink);">
+              <th style="padding: 16px 24px;">Wochentag</th>
+              <th style="padding: 16px 24px;">Fokus-Aufgabe</th>
+              <th style="padding: 16px 24px;">Beschreibung</th>
+              <th style="padding: 16px 24px; text-align: right;">Zeitaufwand</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 16px 24px; font-weight: 600;">Montag</td>
+              <td style="padding: 16px 24px; color: var(--green); font-weight: 600;">Trainer-Recherche</td>
+              <td style="padding: 16px 24px; color: var(--muted);">Finde 5-10 neue College-Programme, die sportlich, akademisch und finanziell passen. Trage sie in deinen Tracker ein.</td>
+              <td style="padding: 16px 24px; text-align: right; font-weight: 600;">60-90 Min.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 16px 24px; font-weight: 600;">Dienstag</td>
+              <td style="padding: 16px 24px; color: var(--green); font-weight: 600;">Personalisierung</td>
+              <td style="padding: 16px 24px; color: var(--muted);">Bereite deine E-Mail-Entwürfe für die Trainer vor. Suche nach einer Kadereigentümlichkeit oder sportlichen Besonderheit.</td>
+              <td style="padding: 16px 24px; text-align: right; font-weight: 600;">45-60 Min.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 16px 24px; font-weight: 600;">Mittwoch</td>
+              <td style="padding: 16px 24px; color: var(--green); font-weight: 600;">Outreach (Versand)</td>
+              <td style="padding: 16px 24px; color: var(--muted);">Sende deine E-Mails ab. Achte auf das richtige Timing (US-Vormittag, d.h. ab 14:00-17:00 Uhr deutscher Zeit).</td>
+              <td style="padding: 16px 24px; text-align: right; font-weight: 600;">30 Min.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 16px 24px; font-weight: 600;">Donnerstag</td>
+              <td style="padding: 16px 24px; color: var(--green); font-weight: 600;">Social Media DMs</td>
+              <td style="padding: 16px 24px; color: var(--muted);">Nutze Instagram-DMs, um kurzen und professionellen Erstkontakt zu Team-Accounts aufzubauen.</td>
+              <td style="padding: 16px 24px; text-align: right; font-weight: 600;">30 Min.</td>
+            </tr>
+            <tr style="border-bottom: 1px solid var(--line);">
+              <td style="padding: 16px 24px; font-weight: 600;">Freitag</td>
+              <td style="padding: 16px 24px; color: var(--green); font-weight: 600;">Follow-ups</td>
+              <td style="padding: 16px 24px; color: var(--muted);">Sende höfliche Nachfass-Mails an Trainer, die du vor 7-10 Tagen angeschrieben hast und die noch nicht geantwortet haben.</td>
+              <td style="padding: 16px 24px; text-align: right; font-weight: 600;">45 Min.</td>
+            </tr>
+            <tr>
+              <td style="padding: 16px 24px; font-weight: 600;">Wochenende</td>
+              <td style="padding: 16px 24px; color: var(--blue); font-weight: 600;">Akademisches &amp; Video</td>
+              <td style="padding: 16px 24px; color: var(--muted);">Lerne für TOEFL/SAT, arbeite an deinen Schulnoten oder schneide neues Highlight-Material deiner Spiele.</td>
+              <td style="padding: 16px 24px; text-align: right; font-weight: 600;">Flexibel</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" style="background: linear-gradient(135deg, var(--green-soft) 0%, var(--blue-soft) 100%); text-align: center; padding: 80px 0;">
+    <div class="container">
+      <h2 style="font-size: 32px; margin-bottom: 16px;">Bereit, deinen Fahrplan zu starten?</h2>
+      <p style="color: var(--muted); max-width: 600px; margin: 0 auto 32px auto; font-size: 16px;">
+        Mach den ersten Schritt und lade dir in unserer Beta die passenden Checklisten und den Notion-Tracker herunter.
+      </p>
+      <button class="btn btn-green btn-cta-open" type="button">Beta freischalten</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-mark" href="index.html" aria-label="BetOnU Startseite"><img src="assets/logo-full-on-dark.png" alt="BetOnU Logo" class="betonu-logo" /></a>
+          <p class="footer-desc">
+            BetOnU ist das führende DIY-Recruiting-Bildungssystem für europäische Fußballer. Wir sind keine Agentur, sondern befähigen dich, deine US-College-Karriere eigenständig und erfolgreich zu starten.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="produkt.html">Produkt &amp; Preise</a></li>
+            <li><a href="wie-es-funktioniert.html">Die BetOnU Methode</a></li>
+            <li><a href="fuer-eltern.html">Für Eltern</a></li>
+            <li><a href="erfahrungen.html">Erfahrungen &amp; Berichte</a></li>
+            <li><a href="about.html">Über uns</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Wissen &amp; Ressourcen</h4>
+          <ul class="footer-links">
+            <li><a href="college-soccer-101.html">College Soccer 101</a></li>
+            <li><a href="rekrutierungsprozess.html">Rekrutierungsprozess</a></li>
+            <li><a href="stipendien-und-kosten.html">Stipendien &amp; Kosten</a></li>
+            <li><a href="college-leben.html">College-Leben</a></li>
+            <li><a href="faq.html">Häufige Fragen (FAQ)</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BetOnU. Alle Rechte vorbehalten.</p>
+        <p class="footer-desc" style="max-width: 480px; text-align: right; margin-top: 0; font-size: 11px;">
+          Disclaimer: BetOnU ist ein Bildungsdienstleister. Wir garantieren keine College-Zulassung, Visa-Erteilung oder Stipendien-Angebote. Der sportliche und akademische Erfolg hängt vom individuellen Einsatz ab.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- APPLICATION MODAL OVERLAY -->
+  <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Modal schließen" type="button">&times;</button>
+      
+      <!-- Primary View: The Form -->
+      <div class="modal-form-body" id="modalFormBody">
+        <h3 id="modalTitle">Beta-Zugang sichern</h3>
+        <p class="modal-intro">
+          BetOnU startet in Kürze die exklusive Beta-Testphase für ambitionierte Spieler. Trage dich jetzt ein, um als einer der Ersten Zugriff zu erhalten.
+        </p>
+        <form class="beta-application-form" id="betaForm">
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantName">Dein Name *</label>
+              <input id="applicantName" placeholder="Z.B. Lukas Schmidt" required type="text">
+            </div>
+            <div class="form-group">
+              <label for="applicantEmail">E-Mail-Adresse *</label>
+              <input id="applicantEmail" placeholder="Z.B. lukas@soccer.de" required type="email">
+            </div>
+          </div>
+          
+          <div class="form-group-row">
+            <div class="form-group">
+              <label for="applicantAge">Geburtsjahr *</label>
+              <input id="applicantAge" max="2015" min="2004" placeholder="Z.B. 2008" required type="number">
+            </div>
+            <div class="form-group">
+              <label for="applicantPosition">Hauptposition *</label>
+              <select id="applicantPosition" required>
+                <option disabled selected value="">Wählen...</option>
+                <option value="goalkeeper">Torwart</option>
+                <option value="defender">Abwehrspieler</option>
+                <option value="midfielder">Mittelfeldspieler</option>
+                <option value="winger">Außenspieler</option>
+                <option value="striker">Stürmer</option>
+              </select>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantClub">Aktueller Verein &amp; Spielklasse *</label>
+            <input id="applicantClub" placeholder="Z.B. FC Köln U17, Westfalenliga" required type="text">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantVideo">Link zum Highlight-Video (optional)</label>
+            <input id="applicantVideo" placeholder="Z.B. YouTube, Vimeo, Veo Link" type="url">
+          </div>
+          
+          <div class="form-group">
+            <label for="applicantMotivation">Warum bist du ein perfekter DIY-Kandidat? (optional)</label>
+            <textarea id="applicantMotivation" placeholder="Erzähle uns kurz von deinen US-Zielen..."></textarea>
+          </div>
+          
+          <div class="form-privacy-note">
+            Mit Absenden dieses Formulars stimmst du zu, dass wir deine Daten zur Bearbeitung der Beta-Bewerbung speichern. Keine Weitergabe an Dritte.
+          </div>
+          
+          <button class="btn btn-green btn-cta-submit" type="submit">Bewerbung absenden</button>
+        </form>
+      </div>
+      
+      <!-- Secondary View: Success Screen -->
+      <div class="modal-success-panel" id="successPanel" style="display: none;">
+        <div class="success-icon-badge">✓</div>
+        <h3>Bewerbung erfolgreich eingegangen!</h3>
+        <p class="success-msg">
+          Vielen Dank, <strong id="successName">Spieler</strong>! Deine Bewerbungsdaten für die BetOnU Beta-Testphase wurden erfasst. Wir haben eine Bestätigungs-E-Mail an <strong id="successEmail">deine E-Mail</strong> gesendet.
+        </p>
+        <div class="success-next-steps">
+          <h4>Deine nächsten Schritte:</h4>
+          <ol>
+            <li><strong>Sichte dein Videomaterial:</strong> College-Trainer wollen Highlights sehen. Fange jetzt schon an, Spielszenen zu schneiden.</li>
+            <li><strong>Prüfe deine Schulnoten:</strong> Dein Notendurchschnitt (GPA) entscheidet über deine akademischen Stipendien.</li>
+            <li><strong>Bleib bereit:</strong> Wir melden uns in den nächsten Tagen mit deinem Auswertungs-Feedback bei dir!</li>
+          </ol>
+        </div>
+        <button class="btn btn-primary" id="successCloseBtn" type="button">Fenster schließen</button>
+      </div>
+      
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

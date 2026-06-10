@@ -10,7 +10,17 @@ The main goal is to keep pricing aligned with BetOnU’s positioning as a low-co
 
 ---
 
-## Current Pricing Direction
+## FINAL Launch Pricing (CONFIRMED June 2026)
+Locked by the founder. Full details in [08_Offer_and_Pricing_FINAL.md](08_Offer_and_Pricing_FINAL.md).
+
+- **Core: €199 one-time** — complete DIY recruiting system.
+- **Premium: €799 one-time, or 4 × €199** — Core + personal expert feedback + 12-month results guarantee.
+- **Premium guarantee:** full refund if no US university offer within 12 months AND the player documents the full required effort (all phases done, 50+ coaches contacted with follow-ups, feedback submitted + implemented, stayed active). Effort-based, not unconditional.
+- **Premium capped** at 20 spots per launch cohort (solo-founder feedback capacity).
+
+---
+
+## Current Pricing Direction (historical context)
 A strong current direction is:
 
 - one-time payment for the complete system
