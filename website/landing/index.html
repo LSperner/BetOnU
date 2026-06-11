@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BetOnU — US-College-Soccer-Recruiting, selbst gesteuert</title>
+  <meta name="description" content="BetOnU gibt internationalen Fußballspielern das System, die Tools und die Schritt-für-Schritt-Begleitung, um US-Colleges selbst zu kontaktieren — transparent und zu einem Bruchteil der Agenturkosten." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="BetOnU — US-College-Soccer-Recruiting, selbst gesteuert" />
+  <meta property="og:description" content="Das DIY-System fürs College-Soccer-Recruiting. Volle Kontrolle, transparente Kosten, ohne Agentur." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient background -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--one" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--two" aria-hidden="true"></div>
+
+  <a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="brand" aria-label="BetOnU Startseite">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2 4 6v6c0 5 3.4 8.3 8 10 4.6-1.7 8-5 8-10V6l-8-4Z" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+        </span>
+        <span class="brand__name">Bet<span class="brand__accent">On</span>U</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Hauptnavigation">
+        <a href="#how">So funktioniert's</a>
+        <a href="#features">Toolkit</a>
+        <a href="#compare">Vs. Agentur</a>
+        <a href="#pricing">Angebot</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#cta" class="btn btn--primary btn--sm">Readiness-Check</a>
+        <button class="nav__burger" id="navBurger" aria-label="Menü öffnen" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="nav__mobile" id="mobileMenu" hidden>
+      <a href="#how">So funktioniert's</a>
+      <a href="#features">Toolkit</a>
+      <a href="#compare">Vs. Agentur</a>
+      <a href="#pricing">Angebot</a>
+      <a href="#faq">FAQ</a>
+      <a href="#cta" class="btn btn--primary">Kostenlosen Readiness-Check starten</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="hero">
+      <div class="container hero__inner">
+        <span class="eyebrow reveal" data-reveal>
+          <span class="eyebrow__dot"></span>
+          DIY-Recruiting für internationale Spieler
+        </span>
+
+        <h1 class="hero__title reveal" data-reveal>
+          US-College-Soccer-Recruiting.<br />
+          <span class="grad-text">Selbst gesteuert. Profi-Niveau.</span>
+        </h1>
+
+        <p class="hero__sub reveal" data-reveal>
+          BetOnU gibt dir das System, die Vorlagen und die Schritt-für-Schritt-Begleitung,
+          um passende Colleges <strong>selbst zu kontaktieren</strong> — transparent und zu
+          einem Bruchteil der Agenturkosten.
+        </p>
+
+        <div class="hero__cta reveal" data-reveal>
+          <a href="#cta" class="btn btn--primary btn--lg">
+            Kostenlosen Readiness-Check starten
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="#how" class="btn btn--ghost btn--lg">So funktioniert's</a>
+        </div>
+
+        <ul class="hero__trust reveal" data-reveal>
+          <li>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Kein Agentur-Vertrag
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Volle Kontrolle
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+            Transparente Kosten
+          </li>
+        </ul>
+
+        <!-- Glass mock panel -->
+        <div class="hero__panel reveal" data-reveal aria-hidden="true">
+          <div class="panel">
+            <div class="panel__bar">
+              <span class="panel__dot"></span><span class="panel__dot"></span><span class="panel__dot"></span>
+              <span class="panel__title">recruiting-tracker</span>
+            </div>
+            <div class="panel__body">
+              <div class="panel__row">
+                <div class="panel__col">
+                  <span class="panel__label">Readiness-Score</span>
+                  <span class="panel__big grad-text">74<span class="panel__unit">/100</span></span>
+                  <div class="meter"><span style="width:74%"></span></div>
+                </div>
+                <div class="panel__col">
+                  <span class="panel__label">Ziel-Colleges</span>
+                  <div class="chiprow">
+                    <span class="chip chip--ok">Match</span>
+                    <span class="chip chip--ok">Match</span>
+                    <span class="chip">Reach</span>
+                    <span class="chip">Safety</span>
+                  </div>
+                </div>
+              </div>
+              <div class="panel__list">
+                <div class="panel__item"><span class="tick" data-on>1</span> Profil &amp; Highlight-Video</div>
+                <div class="panel__item"><span class="tick" data-on>2</span> Coach-Research (12 Programme)</div>
+                <div class="panel__item"><span class="tick">3</span> Outreach &amp; Follow-up</div>
+                <div class="panel__item"><span class="tick">4</span> Angebote vergleichen</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEM / LÖSUNG ============ -->
+    <section class="section" id="problem">
+      <div class="container">
+        <div class="section__head">
+          <span class="kicker">Das Problem</span>
+          <h2 class="section__title">Recruiting ist undurchsichtig — und teuer gemacht.</h2>
+          <p class="section__lead">
+            Klassische Agenturen verlangen vier- bis fünfstellige Beträge, behalten die Kontrolle
+            und liefern selten Transparenz. Dabei lässt sich der Prozess mit dem richtigen System selbst steuern.
+          </p>
+        </div>
+
+        <div class="split">
+          <div class="split__card split__card--bad">
+            <span class="split__tag split__tag--bad">Ohne System</span>
+            <ul class="checklist checklist--bad">
+              <li>Hohe Agenturgebühren, intransparente Leistung</li>
+              <li>Keine Kontrolle über die eigene Außendarstellung</li>
+              <li>Generische Massen-Mails an Coaches</li>
+              <li>Kein klarer Plan, viel verlorene Zeit</li>
+            </ul>
+          </div>
+          <div class="split__card split__card--good">
+            <span class="split__tag split__tag--good">Mit BetOnU</span>
+            <ul class="checklist checklist--good">
+              <li>Transparente Kosten, du behältst die Kontrolle</li>
+              <li>Strukturierte Schritt-für-Schritt-Begleitung</li>
+              <li>Personalisierte Outreach-Vorlagen, die ankommen</li>
+              <li>Klarer 30-Tage-Plan vom Profil bis zum Follow-up</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section__head">
+          <span class="kicker">So funktioniert's</span>
+          <h2 class="section__title">Vier Phasen. Ein klarer Weg.</h2>
+          <p class="section__lead">
+            Kein Rätselraten: Du folgst einem erprobten Ablauf — und behältst in jeder Phase die Kontrolle.
+          </p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal" data-reveal>
+            <span class="step__num">01</span>
+            <h3 class="step__title">Readiness-Check</h3>
+            <p>Niveau, Akademik (GPA), Budget und Ziele einordnen — und realistisch verstehen, wo du stehst.</p>
+          </li>
+          <li class="step reveal" data-reveal>
+            <span class="step__num">02</span>
+            <h3 class="step__title">Ziel-Colleges finden</h3>
+            <p>Passende Programme und Coaches recherchieren — mit Vorlagen, die Match, Reach und Safety sauber trennen.</p>
+          </li>
+          <li class="step reveal" data-reveal>
+            <span class="step__num">03</span>
+            <h3 class="step__title">Outreach starten</h3>
+            <p>Personalisierte E-Mails und ein überzeugendes Highlight-Video vorbereiten — und gezielt versenden.</p>
+          </li>
+          <li class="step reveal" data-reveal>
+            <span class="step__num">04</span>
+            <h3 class="step__title">Follow-up &amp; Entscheidung</h3>
+            <p>Gespräche führen, dranbleiben und eingehende Angebote strukturiert vergleichen.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES / BENTO ============ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head">
+          <span class="kicker">Das Toolkit</span>
+          <h2 class="section__title">Alles, was du für den Prozess brauchst.</h2>
+          <p class="section__lead">
+            Kein loses Sammelsurium — ein zusammenhängendes System aus Tools, Vorlagen und Guides.
+          </p>
+        </div>
+
+        <div class="bento">
+          <article class="bento__card bento__card--wide reveal" data-reveal>
+            <div class="bento__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+            </div>
+            <h3>Outreach-Vorlagen</h3>
+            <p>Personalisierte E-Mail- und Follow-up-Vorlagen, die Coaches tatsächlich lesen — statt generischer Massen-Mails.</p>
+          </article>
+
+          <article class="bento__card reveal" data-reveal>
+            <div class="bento__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+            </div>
+            <h3>Coach-Research</h3>
+            <p>Strukturierte Templates, um passende Programme und Ansprechpartner zu finden und zu bewerten.</p>
+          </article>
+
+          <article class="bento__card reveal" data-reveal>
+            <div class="bento__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
+            </div>
+            <h3>Budget-Rechner</h3>
+            <p>Kosten realistisch durchrechnen — mit Ampel-Logik, die zeigt, ob ein Szenario im Rahmen bleibt.</p>
+          </article>
+
+          <article class="bento__card bento__card--tall reveal" data-reveal>
+            <div class="bento__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3>30-Tage-Roadmap</h3>
+            <p>Ein interaktiver Launch-Plan vom Profil bis zum ersten Follow-up — mit Fortschritts-Tracking, das deinen Stand speichert.</p>
+            <div class="bento__meter">
+              <div class="meter meter--sm"><span style="width:60%"></span></div>
+              <span class="bento__metertext">Tag 18 / 30</span>
+            </div>
+          </article>
+
+          <article class="bento__card reveal" data-reveal>
+            <div class="bento__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m22 8-6 4 6 4V8Z"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg>
+            </div>
+            <h3>Highlight-Video-Guide</h3>
+            <p>Was rein muss, was raus muss — damit dein Video in den ersten 30 Sekunden überzeugt.</p>
+          </article>
+
+          <article class="bento__card reveal" data-reveal>
+            <div class="bento__icon">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 1.5 9 1.5 12 0v-5"/></svg>
+            </div>
+            <h3>Akademik &amp; GPA</h3>
+            <p>Guide zum akademischen Übergang — damit Noten und Anforderungen nicht zum Stolperstein werden.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPARE: DIY vs AGENTUR ============ -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section__head">
+          <span class="kicker">Vergleich</span>
+          <h2 class="section__title">BetOnU (DIY) vs. klassische Agentur</h2>
+          <p class="section__lead">
+            Gleicher Prozess, andere Voraussetzungen. Der Unterschied liegt bei Kosten, Kontrolle und Transparenz.
+          </p>
+        </div>
+
+        <div class="compare">
+          <div class="compare__table" role="table" aria-label="Vergleich BetOnU gegen Agentur">
+            <div class="compare__row compare__row--head" role="row">
+              <span role="columnheader">Kriterium</span>
+              <span class="compare__col--us" role="columnheader">
+                <span class="compare__brand">BetOnU</span>
+              </span>
+              <span class="compare__col--them" role="columnheader">Klassische Agentur</span>
+            </div>
+
+            <div class="compare__row" role="row">
+              <span role="cell">Kosten</span>
+              <span class="compare__col--us" role="cell"><i class="yes"></i> Transparent &amp; planbar</span>
+              <span class="compare__col--them" role="cell"><i class="no"></i> Oft vier- bis fünfstellig</span>
+            </div>
+            <div class="compare__row" role="row">
+              <span role="cell">Kontrolle</span>
+              <span class="compare__col--us" role="cell"><i class="yes"></i> Du steuerst alles selbst</span>
+              <span class="compare__col--them" role="cell"><i class="no"></i> Agentur entscheidet</span>
+            </div>
+            <div class="compare__row" role="row">
+              <span role="cell">Transparenz</span>
+              <span class="compare__col--us" role="cell"><i class="yes"></i> Jeder Schritt nachvollziehbar</span>
+              <span class="compare__col--them" role="cell"><i class="no"></i> Blackbox-Prozess</span>
+            </div>
+            <div class="compare__row" role="row">
+              <span role="cell">Beziehung zu Coaches</span>
+              <span class="compare__col--us" role="cell"><i class="yes"></i> Direkter, echter Kontakt</span>
+              <span class="compare__col--them" role="cell"><i class="no"></i> Vermittelt über Dritte</span>
+            </div>
+            <div class="compare__row" role="row">
+              <span role="cell">Skills fürs Leben</span>
+              <span class="compare__col--us" role="cell"><i class="yes"></i> Du lernst den Prozess</span>
+              <span class="compare__col--them" role="cell"><i class="no"></i> Abhängigkeit bleibt</span>
+            </div>
+            <div class="compare__row" role="row">
+              <span role="cell">Zeitaufwand</span>
+              <span class="compare__col--us" role="cell"><i class="mid"></i> Eigeninitiative nötig</span>
+              <span class="compare__col--them" role="cell"><i class="mid"></i> Weniger Eigenaufwand</span>
+            </div>
+          </div>
+          <p class="compare__note">
+            Ehrlich bleibt ehrlich: DIY bedeutet Eigeninitiative. BetOnU nimmt dir nicht die Arbeit ab —
+            es macht sie planbar und gibt dir die Tools, sie richtig zu machen.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING / ANGEBOT ============ -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section__head">
+          <span class="kicker">Angebot</span>
+          <h2 class="section__title">Starte kostenlos. Entscheide dann.</h2>
+          <p class="section__lead">
+            Erst der kostenlose Readiness-Check — danach entscheidest du, ob das volle Toolkit zu dir passt.
+          </p>
+        </div>
+
+        <div class="pricing">
+          <article class="price-card reveal" data-reveal>
+            <span class="price-card__tag">Schritt 1</span>
+            <h3 class="price-card__name">Readiness-Check</h3>
+            <div class="price-card__price">0&nbsp;€</div>
+            <p class="price-card__desc">Eine ehrliche Standortbestimmung — ohne Verpflichtung.</p>
+            <ul class="price-card__list">
+              <li>Niveau- &amp; Akademik-Einordnung</li>
+              <li>Erste Budget-Orientierung</li>
+              <li>Konkreter nächster Schritt</li>
+            </ul>
+            <a href="#cta" class="btn btn--ghost btn--block">Kostenlos starten</a>
+          </article>
+
+          <article class="price-card price-card--featured reveal" data-reveal>
+            <span class="price-card__tag price-card__tag--hot">Empfohlen</span>
+            <h3 class="price-card__name">BetOnU Toolkit</h3>
+            <div class="price-card__price">
+              <span class="price-card__draft">Preis folgt</span>
+              <span class="price-card__sub">Entwurf — wird vor Launch festgelegt</span>
+            </div>
+            <p class="price-card__desc">Das komplette DIY-System für den gesamten Prozess.</p>
+            <ul class="price-card__list">
+              <li>Alle Vorlagen: Outreach, Follow-up, Research</li>
+              <li>Budget-Rechner &amp; 30-Tage-Roadmap</li>
+              <li>Highlight-Video- &amp; Akademik-Guides</li>
+              <li>Updates &amp; neue Playbooks</li>
+            </ul>
+            <a href="#cta" class="btn btn--primary btn--block">Auf die Liste setzen</a>
+          </article>
+
+          <article class="price-card reveal" data-reveal>
+            <span class="price-card__tag">Optional</span>
+            <h3 class="price-card__name">1:1-Begleitung</h3>
+            <div class="price-card__price">
+              <span class="price-card__draft">Auf Anfrage</span>
+              <span class="price-card__sub">Entwurf — begrenzte Plätze</span>
+            </div>
+            <p class="price-card__desc">Persönliche Unterstützung an den entscheidenden Stellen.</p>
+            <ul class="price-card__list">
+              <li>Feedback zu Profil &amp; Video</li>
+              <li>Review deiner Ziel-College-Liste</li>
+              <li>Sparring beim Outreach</li>
+            </ul>
+            <a href="#cta" class="btn btn--ghost btn--block">Interesse anmelden</a>
+          </article>
+        </div>
+        <p class="pricing__legal">
+          Hinweis: BetOnU ist keine Agentur und verspricht keine Stipendien, Zulassungen, Visa oder Coach-Antworten.
+          Es unterstützt dich dabei, den Prozess selbst zu steuern.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head">
+          <span class="kicker">FAQ</span>
+          <h2 class="section__title">Häufige Fragen</h2>
+        </div>
+
+        <div class="faq" id="faqList">
+          <details class="faq__item">
+            <summary>Vermittelt BetOnU mir ein Stipendium?</summary>
+            <div class="faq__body">
+              <p>Nein. BetOnU ist keine Agentur und vermittelt weder Stipendien noch Zulassungen. Es gibt dir das System
+              und die Tools, um Colleges selbst zu kontaktieren und deine Readiness zu verbessern — die Entscheidung
+              liegt am Ende bei den Coaches und Programmen.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Für wen ist BetOnU gedacht?</summary>
+            <div class="faq__body">
+              <p>Für internationale Fußballspieler, die ein US-College-Soccer-Stipendium anstreben und den Prozess
+              eigenständig, transparent und ohne überteuerte Agentur steuern wollen.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Brauche ich technisches Vorwissen?</summary>
+            <div class="faq__body">
+              <p>Nein. Die Tools sind so gebaut, dass du sie ohne Vorkenntnisse nutzen kannst. Du folgst einem klaren
+              Ablauf und füllst Vorlagen mit deinen eigenen Daten.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Wie viel Zeit muss ich investieren?</summary>
+            <div class="faq__body">
+              <p>DIY heißt Eigeninitiative. Die 30-Tage-Roadmap strukturiert den Aufwand in machbare Schritte — wie
+              schnell du vorankommst, bestimmst du selbst.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Was kostet das Ganze?</summary>
+            <div class="faq__body">
+              <p>Der Readiness-Check ist kostenlos. Der Preis fürs volle Toolkit wird vor dem Launch festgelegt — der
+              Anspruch ist: ein Bruchteil klassischer Agenturkosten, bei voller Transparenz.</p>
+            </div>
+          </details>
+          <details class="faq__item">
+            <summary>Garantiert BetOnU Ergebnisse?</summary>
+            <div class="faq__body">
+              <p>Nein, seriöserweise nicht. Niemand kann Angebote, Visa oder Zulassungen garantieren. BetOnU verbessert
+              deine Readiness und macht den Prozess planbar — das erhöht deine Chancen, ersetzt aber keine Leistung auf
+              dem Platz und im Klassenzimmer.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <div class="cta__box reveal" data-reveal>
+          <div class="cta__content">
+            <span class="kicker">Kostenloser Readiness-Check</span>
+            <h2 class="cta__title">Finde in 2 Minuten heraus, wo du stehst.</h2>
+            <p class="cta__lead">
+              Trag dich ein — du bekommst eine ehrliche Ersteinschätzung und den konkreten nächsten Schritt.
+              Keine Verpflichtung, kein Agentur-Pitch.
+            </p>
+            <ul class="cta__points">
+              <li><i class="yes"></i> Standortbestimmung zu Niveau, Akademik &amp; Budget</li>
+              <li><i class="yes"></i> Klarer nächster Schritt für deinen Fall</li>
+              <li><i class="yes"></i> 100&nbsp;% unverbindlich</li>
+            </ul>
+          </div>
+
+          <form class="cta__form" id="checkForm" novalidate>
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Dein Name" required />
+              <span class="field__error" data-error-for="f-name"></span>
+            </div>
+            <div class="field">
+              <label for="f-email">E-Mail</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="du@beispiel.de" required />
+              <span class="field__error" data-error-for="f-email"></span>
+            </div>
+            <div class="field">
+              <label for="f-level">Aktuelles Niveau</label>
+              <select id="f-level" name="level" required>
+                <option value="" disabled selected>Bitte wählen</option>
+                <option>Jugend / Verein (Amateur)</option>
+                <option>Halbprofi / höhere Amateurliga</option>
+                <option>Profi / Akademie</option>
+                <option>Unsicher</option>
+              </select>
+              <span class="field__error" data-error-for="f-level"></span>
+            </div>
+            <button type="submit" class="btn btn--primary btn--block btn--lg" id="submitBtn">
+              <span class="btn__label">Readiness-Check anfordern</span>
+              <span class="btn__spinner" aria-hidden="true"></span>
+            </button>
+            <p class="cta__formnote">Mit dem Absenden stimmst du zu, dass wir dich per E-Mail kontaktieren. Kein Spam.</p>
+
+            <div class="cta__success" id="formSuccess" hidden role="status" aria-live="polite">
+              <span class="cta__successicon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </span>
+              <h3>Danke, <span id="successName">du</span>!</h3>
+              <p>Deine Anfrage ist notiert. Wir melden uns mit deiner Ersteinschätzung.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 8.3 8 10 4.6-1.7 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <span class="brand__name">Bet<span class="brand__accent">On</span>U</span>
+        </a>
+        <p class="footer__tagline">DIY-Recruiting für internationale Fußballspieler. Selbst gesteuert, transparent, ohne Agentur.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer">
+        <div>
+          <h4>Produkt</h4>
+          <a href="#how">So funktioniert's</a>
+          <a href="#features">Toolkit</a>
+          <a href="#pricing">Angebot</a>
+        </div>
+        <div>
+          <h4>Mehr</h4>
+          <a href="#compare">Vs. Agentur</a>
+          <a href="#faq">FAQ</a>
+          <a href="#cta">Readiness-Check</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> BetOnU. Keine Agentur. Keine Garantie auf Stipendien, Zulassungen oder Visa.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
